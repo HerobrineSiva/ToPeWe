@@ -1,13 +1,27 @@
-=====================================================================
-                    RESOURSES COLLECTION
-=====================================================================
+# Software Engineering Resources
 
-Resourse-1 : RES001:
-Title            : Analysis of Software Engineering Skills Gap in the Industry
-Author           : DENIZ AKDUR, ASELSAN Inc., Ankara, Turkey
-Publication Year : 2022
-Resourse Type    : Research Paper from Google Scholar
-Publisher        : ACM Trans. Comput. Educ.
-DOI              : https://doi.org/10.1145/3567837
-Source URL       : https://dl.acm.org/doi/fullHtml/10.1145/3567837#
-Date Accessed    : 10 Nov 2026
+A collection of resources referenced by the Industry-Ready Software Engineering topic.
+
+## RES001 — Main research paper
+
+| Field | Details |
+|---|---|
+| Title | Analysis of Software Engineering Skills Gap in the Industry |
+| Author | Deniz Akdur |
+| Journal | ACM Transactions on Computing Education |
+| Volume / issue | 23(1), Article 16 |
+| Publication information | December 2022 issue; ERIC indexes the record as March 2023 |
+| DOI | https://doi.org/10.1145/3567837 |
+| Publisher page | https://dl.acm.org/doi/10.1145/3567837 |
+| ERIC record | https://eric.ed.gov/?id=EJ1381121 |
+| Original access date | 10 November 2026 |
+
+## Additional reading
+
+1. Paperity reading copy / indexed article text: https://paperity.org/p/377224231/analysis-of-software-engineering-skills-gap-in-the-industry
+
+## Research note
+
+The original notes refer to the paper as a 2022 publication. The ACM issue is identified as December 2022, while ERIC lists March 2023 as its publication date. Preserve this bibliographic nuance rather than treating the dates as contradictory without checking the publication record.
+
+When adding further sources, record the author, title, publisher, date, URL or DOI, source type, and date accessed.
