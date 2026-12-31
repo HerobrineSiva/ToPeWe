@@ -1,0 +1,89 @@
+# Reader Reference — Weaknesses of Gen Z
+
+This document explains the terminology, abbreviations, record identifiers, and reading conventions used in `WeaknessOfTheGenZ.md`.
+
+It is a companion reference. The research findings and source-by-source notes belong in the main record.
+
+---
+
+## 1. Topic terminology
+
+| Term | Meaning |
+|---|---|
+| Gen Z / Generation Z | A demographic generation commonly defined by birth years around the late 1990s through the early 2010s. Exact boundaries vary by source; always use the definition given by the cited source. |
+| Generational generalisation | Applying a claim about some members of a generation to the entire generation without sufficient evidence. |
+| Evidence | Information that supports or challenges a claim, such as measured data, documented observations, or research findings. |
+| Correlation | A statistical relationship between variables. It does not, by itself, prove that one causes the other. |
+| Causation | A relationship in which a change in one factor produces a change in another, established using an appropriate research design. |
+| Population | The people or group a study intends to investigate. |
+| Sample | The subset of a population from which data is collected. |
+| Limitation | A constraint that affects how a study or finding should be interpreted. |
+| Bias | A systematic influence that can distort data collection, analysis, or interpretation. |
+| Primary source | Original evidence or research, such as a study, dataset, official report, or interview record. |
+| Secondary source | A source that analyses, summarises, or interprets other sources. |
+
+## 2. Abbreviations and identifiers
+
+| Abbreviation | Full form / meaning | Usage |
+|---|---|---|
+| ToPeWe | Topic Per Week | The independent learning project |
+| Gen Z | Generation Z | The population discussed |
+| T | Topic | Topic identifier, e.g. T002 |
+| RES | Research Record | Source or investigation record, e.g. RES001 |
+| F | Finding | Evidence-based finding identifier, e.g. F001 |
+| O | Observation | Personal observation or experiment identifier, e.g. O001 |
+| V | Version | Document version, e.g. V001 |
+| DOI | Digital Object Identifier | Persistent identifier for a research publication |
+| URL | Uniform Resource Locator | Web address of a source |
+| ID | Identifier | Unique label assigned to a record |
+| Pending | Not yet entered or verified | Indicates unfinished documentation |
+| N/A | Not applicable | A field does not apply |
+
+## 3. How to read the research record
+
+- **Research questions** define what the investigation is trying to answer. They are not findings.
+- **Research records (RES)** document individual sources or investigations.
+- **Findings (F)** capture claims supported by evidence. Each finding should point to its source.
+- **Observations (O)** capture personal observations or experiments. They must not be presented as population-wide proof.
+- **Confidence** describes how strongly the available evidence supports a finding. Explain the reasoning instead of assigning confidence casually.
+- **Limitations** explain what cannot safely be concluded from a source or investigation.
+- **References** allow readers to locate and verify the original material.
+
+## 4. Confidence guide
+
+| Label | Meaning |
+|---|---|
+| High | Multiple strong, relevant sources or a robust method support the finding, with important limitations considered. |
+| Moderate | Evidence supports the finding, but meaningful limitations or uncertainty remain. |
+| Low | Evidence is limited, indirect, inconsistent, or based on a narrow sample. |
+| Not assessed | Evidence has not yet been evaluated. |
+
+These labels are qualitative guides, not statistical scores.
+
+## 5. Source-quality checklist
+
+Before relying on a source, consider:
+
+1. Who created or published it?
+2. When was it published or updated?
+3. What population and geography does it cover?
+4. How was the information collected?
+5. Is the sample appropriate for the claim?
+6. Does the source distinguish correlation from causation?
+7. Are funding, conflicts of interest, or other biases disclosed?
+8. Can the claim be checked against the original data or other credible sources?
+9. Are there credible findings that disagree?
+10. Does the conclusion go beyond what the evidence supports?
+
+## 6. Reading safeguards
+
+- “Gen Z” is not a single uniform group.
+- Generation boundaries differ between researchers and organisations.
+- A trend in one country should not automatically be applied worldwide.
+- A survey measures the responses and conditions of its sample, not necessarily every member of a generation.
+- Headlines and social-media posts may simplify or exaggerate research.
+- A weakness, challenge, or risk should be described with context, not used as a label for an individual.
+
+## 7. Reference maintenance
+
+When a new abbreviation is introduced in the main research record, add it here with its full form and usage. Avoid reusing an identifier for a different record. If a term has multiple meanings, define the intended meaning in the context of this project.
