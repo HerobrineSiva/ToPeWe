@@ -84,6 +84,30 @@ Before relying on a source, consider:
 - Headlines and social-media posts may simplify or exaggerate research.
 - A weakness, challenge, or risk should be described with context, not used as a label for an individual.
 
+## 10. Substance-use and online-exposure terms
+
+| Term | Meaning |
+|---|---|
+| Substance use | Consumption of alcohol, nicotine, cannabis, medicines, or other psychoactive substances. The exact substance and context should always be specified. |
+| Substance-use disorder (SUD) | A clinically defined pattern of substance use associated with significant impairment or distress. It is not synonymous with experimentation or any single episode of use. |
+| Experimentation | Trying a substance, often described as initial or occasional use. It is not automatically a disorder. |
+| Polysubstance use | Use of more than one substance, either within a period or in a pattern defined by the study. Check each source's exact definition. |
+| Lifetime use | Whether a person has ever used a substance, regardless of how long ago or how often. It is different from current use. |
+| Current use | Use within a specified recent period, such as the past 30 days. The period must be stated. |
+| Problematic internet use | A research term for internet-use patterns associated with difficulty controlling use or negative consequences. Definitions and measurement tools vary; it is not automatically a clinical diagnosis. |
+| Social-media exposure | Encountering content on a social platform. Seeing a post, engaging with it, receiving a recommendation, and purchasing a product are distinct forms of exposure or behaviour. |
+| Self-medication | Using a substance or medicine to try to manage symptoms without appropriate clinical direction. Do not assume this motive without evidence. |
+| Counterfeit medicine | A medicine that is deliberately or fraudulently misrepresented in identity, composition, or source. A counterfeit pill may contain ingredients different from what its appearance or label suggests. |
+| Nitazenes | A group of potent synthetic opioids. Claims about their presence in counterfeit products require toxicology or public-health evidence tied to a specific place and period. |
+| Dextromethorphan (DXM) | An ingredient used in some cough medicines. Misuse and health risks depend on dose, formulation, co-use, and individual factors; do not confuse normal therapeutic use with misuse. |
+| 7-hydroxymitragynine (7-OH) | A kratom-related alkaloid sometimes sold in concentrated products. Product composition, regulatory status, and health-risk evidence should be checked using current authoritative sources. |
+| Telehealth / telemedicine | Health services delivered remotely using communication technology. Legitimate regulated care must be distinguished from illicit online supply or unsafe prescribing. |
+| E-drugs | A marketing or colloquial label sometimes applied to audio or visual tracks claimed to produce drug-like effects. The term does not establish that such effects are pharmacologically equivalent to drugs. |
+| Harm reduction | Practical measures intended to reduce health and safety risks associated with substance use, without requiring assumptions or stigma about the person. |
+| De-addiction | A term used in Indian public-health and service contexts for treatment and support relating to substance dependence or substance-use problems. |
+| MANAS | India's National Narcotics Helpline/platform, associated with the toll-free number 1933. Check current official NCB information for service details. |
+| Nasha Mukt Bharat Abhiyaan (NMBA) | Government of India's campaign addressing substance-use prevention, awareness, treatment, and rehabilitation. |
+
 ## 7. Reference maintenance
 
 When a new abbreviation is introduced in the main research record, add it here with its full form and usage. Avoid reusing an identifier for a different record. If a term has multiple meanings, define the intended meaning in the context of this project.
