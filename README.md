@@ -114,11 +114,11 @@ The filenames below reflect the repository as it currently exists. In particular
 ```text
 ToPeWe/
 ├── Industry-Ready Software Engineering/
-│   ├── Documentation Of Software Engineering
+│   ├── Documentation Of Software Engineering.md
 │   ├── ReaderReference.md
 │   └── Resourses
 ├── Quantum Computing/
-│   ├── QuantumComputing
+│   ├── QuantumComputing.md
 │   ├── ReaderReference.md
 │   └── Resourses
 └── README.md
@@ -130,7 +130,7 @@ ToPeWe/
 
 The learning record is **Week 001**, **Topic Code T001**, **Version V002**. It has been reconstructed to correct foundational explanations of qubits, superposition, entanglement, measurement, hardware, applications, and cybersecurity, with limitations and references. The reader reference explains the technical vocabulary.
 
-- [Open the Quantum Computing notes](<./Quantum%20Computing/QuantumComputing>)
+- [Open the Quantum Computing notes](<./Quantum%20Computing/QuantumComputing.md>)
 - [Open the Quantum Computing reader reference](<./Quantum%20Computing/ReaderReference.md>)
 - [Open the Quantum Computing resources](<./Quantum%20Computing/Resourses>)
 
@@ -138,7 +138,7 @@ The learning record is **Week 001**, **Topic Code T001**, **Version V002**. It h
 
 The research record has been reconstructed around Deniz Akdur's *Analysis of Software Engineering Skills Gap in the Industry*. It distinguishes the paper's reported findings from the learner's observations about technical and non-technical skills, self-awareness, and learning behaviours. The informal labels from the original notes are preserved with context and cautions.
 
-- [Open the software engineering research record](<./Industry-Ready%20Software%20Engineering/Documentation%20Of%20Software%20Engineering>)
+- [Open the software engineering research record](<./Industry-Ready%20Software%20Engineering/Documentation%20Of%20Software%20Engineering.md>)
 - [Open the software engineering reader reference](<./Industry-Ready%20Software%20Engineering/ReaderReference.md>)
 - [Open the software engineering resources](<./Industry-Ready%20Software%20Engineering/Resourses>)
 
