@@ -163,6 +163,39 @@ A third research overview was supplied on 2026-12-31. It compares reported workp
 - Long working hours may be shaped by sector, occupation, income, enforcement, and employment arrangements. Do not assume every Indian worker or Gen Z employee has the same experience.
 - Economic uncertainty, housing affordability, digital fatigue, academic competition, work culture, and treatment access may interact. The supplied comparison does not establish the relative causal contribution of each factor.
 
+### 5.6 Social-media platform failures, online harms, and India's regulatory response
+
+A fourth overview was supplied on 2026-12-31. It describes concerns about social-media platforms' handling of deepfakes, financial scams, cyberbullying, child safety, and creator-economy disputes, alongside proposed and reported changes to India's online-safety and intermediary framework.
+
+**Evidence status:** This is a policy and current-affairs research lead, not a verified legal analysis. The claims below need checking against the official draft, Gazette notifications, court orders, platform transparency reports, and the underlying government data. Distinguish proposals under consultation from rules already notified or in force.
+
+#### Developments and claims supplied
+
+1. **Proposed online-safety framework:** The supplied Indian Express explainer and video reports describe proposals associated with Union IT Minister Ashwini Vaishnaw. Measures reportedly under consideration include expanded powers to block accounts or services, verification requirements for messaging platforms, restrictions on potentially harmful design features for minors, and a dedicated online-safety fund. Confirm the actual draft text, legal authority, scope, safeguards, consultation status, and whether each item is a proposal or an existing obligation.
+2. **Shorter takedown response windows:** The supplied overview states that amendments effective 20 February 2026 reduced the response period for government- or court-directed takedowns from 36 hours to 3 hours, and set a 2-hour period for certain sensitive complaints. Verify the exact amendment, rule numbers, commencement date, categories of requests, and whether the deadline applies to removal, acknowledgement, or another compliance step. Record concerns about mistaken removal of journalism, satire, and lawful speech as stakeholder concerns, not proven outcomes unless supported by evidence.
+3. **Increase in blocking and restriction activity:** The overview cites approximately 5.44 million pieces of content and accounts restricted by Meta in India during the first half of 2026, and nearly 1.95 lakh blocking orders over March–July 2026. These figures require careful source tracing. Establish whether the Meta figure combines content items and accounts, which products and legal bases it covers, and whether it represents proactive enforcement or government requests. For the blocking-order figure, identify the issuing authority, the meaning of an order, the number of URLs/accounts affected, and the source dataset. Do not treat the two numbers as directly comparable.
+4. **Youth access and classroom phone restrictions:** The supplied Times of India report describes state-level debate, including Andhra Pradesh and Karnataka, about age-based social-media restrictions and limits on phone use in classrooms. Confirm each state's actual policy status: proposal, political statement, consultation, executive direction, or enacted rule. Separate social-media age limits from school-device policies.
+5. **Creator-economy and copyright disputes:** The overview points to concerns about allegedly false copyright strikes affecting creators and to legal disputes over intermediary takedown processes and safe-harbour liability. Verify the specific cases, legal arguments, and evidence of economic impact. Do not assume that every copyright complaint is fraudulent or that a reported dispute establishes a systemic platform-wide failure.
+
+#### Questions for verification
+
+- What exact failures are attributed to platforms: failure to detect harmful content, slow response, inconsistent enforcement, weak user protection, or lack of transparency?
+- Which measures are in the official draft, which are already in force, and which are only political proposals or media interpretations?
+- What appeal, notice, transparency, proportionality, and independent-review safeguards accompany account or service blocking?
+- How are age assurance and messaging-app verification defined, and what privacy, security, and access implications could follow?
+- Do shorter takedown windows increase removal errors, or is this only a concern raised by commentators? What evidence is available?
+- What do platform transparency reports measure, and can their figures be compared across companies or reporting periods?
+- How should India balance protection from scams, deepfakes, child exploitation, and cyberbullying with freedom of expression, privacy, due process, and access to information?
+
+#### Interpretation safeguards
+
+- A draft framework is not law merely because it has been reported in the news.
+- A takedown request, a blocking order, a removed URL, a restricted post, and a disabled account are different units.
+- A platform's transparency-report count does not automatically show how many unique users were affected or whether every action was government-directed.
+- Reports of false copyright strikes and mistaken removals should be documented with case-level evidence where possible.
+- Online harms affect people across age groups. Do not frame the problem as a weakness unique to Gen Z; investigate youth-specific exposure separately from platform-wide governance.
+- Regulatory action can address genuine harms while also creating risks of over-removal, privacy intrusion, or excessive state control. Evaluate both sides against the actual text and evidence.
+
 ## 6. Findings register
 
 Do not mark a claim as established merely because it appears in an article, video, or commentary. Record the source, population, method, and limitations first.
@@ -173,7 +206,9 @@ Do not mark a claim as established merely because it appears in an article, vide
 | F002 | Economic conditions may delay or obstruct traditional adult milestones. | Initial source leads R006–R008 | Not yet established | Not assessed | Compare economic indicators across generations and countries. |
 | F003 | AI may reshape entry-level work available to young adults. | Initial source leads R007–R008 | Not yet established | Not assessed | Separate exposure to automation from demonstrated job displacement. |
 | F004 | Workplace expectations, institutional trust, and online activism may create distinct challenges. | Initial source leads R009–R011 | Not yet established | Not assessed | Seek representative surveys and case studies. |
-| F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |\n| F006 | India-specific academic, workplace, and treatment-access conditions may differ from selected global patterns, while financial anxiety and workplace stress are reported internationally. | Initial source leads R023–R031 | India and selected international survey populations; not yet verified | Not assessed | Figures are not directly comparable until definitions, samples, years, and denominators are checked. |
+| F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |
+| F006 | India-specific academic, workplace, and treatment-access conditions may differ from selected global patterns, while financial anxiety and workplace stress are reported internationally. | Initial source leads R023–R031 | India and selected international survey populations; not yet verified | Not assessed | Figures are not directly comparable until definitions, samples, years, and denominators are checked. |
+| F007 | Reported platform failures and online harms have contributed to debate over stronger social-media regulation in India, but the scale of harms and effects of proposed or recent rules require source-level verification. | Initial source leads R032–R037 | India; platform governance and youth safety | Not assessed | Separate proposed measures from operative law; verify takedown deadlines and blocking statistics using official documents and original disclosures. |
 
 ## 7. Source register
 
@@ -209,7 +244,9 @@ These are the links supplied with the initial overview. The descriptions below i
 | R021 | [Annie E. Casey Foundation: Generation Z and mental health](https://www.aecf.org/blog/generation-z-and-mental-health) | Secondary data summary | Trace the 20% and 42% figures to the original federal datasets and identify their age groups and years. |
 | R022 | [McKinsey: Behavioural-health challenges facing Generation Z](https://www.mckinsey.com/industries/healthcare/our-insights/addressing-the-unprecedented-behavioral-health-challenges-facing-generation-z) | Healthcare analysis / survey summary | Verify the 1.6–1.8 comparison and cost-barrier denominator against the underlying data. |
 
-### Additional source leads supplied on 2026-12-31 (India and global comparison)\n\n
+### Additional source leads supplied on 2026-12-31 (India and global comparison)
+
+
 | R023 | [Frontline: Student suicides, academic pressure, and NCRB data](https://frontline.thehindu.com/social-issues/social-justice/societyeducationstudent-suicides-india-academic-pressure-ncrb/article71527896.ece) | Journalism citing administrative data | Verify NCRB tables, years, category definitions, and the article's interpretation. Aggregate suicide data does not establish exam pressure as the cause. |
 | R024 | [Nema Club: Gen Z mental-health commentary](https://www.nemaclub.com/post/why-gen-z-is-going-into-depression-more-the-real-reasons-nobody-talks-about) | Commentary / secondary source | Trace every statistic to original research; do not treat commentary as primary evidence. |
 | R025 | [YouTube video supplied with the India comparison](https://www.youtube.com/watch?v=qnDSmx9KFaw) | Video commentary | Identify creator, publication date, cited sources, and original evidence. |
@@ -219,7 +256,19 @@ These are the links supplied with the initial overview. The descriptions below i
 | R029 | [NDTV: Fiama–Nielsen survey on Gen Z mental-health concerns in India](https://www.ndtv.com/lifestyle/world-mental-health-day-2024-21-of-gen-z-in-india-believe-that-work-life-imbalance-is-contributing-to-their-mental-health-concerns-states-survey-6759384) | Journalism / survey summary | Find the original survey report; distinguish respondents' beliefs from clinical prevalence. |
 | R030 | [Deloitte: World Mental Health Day, Germany edition](https://www.deloitte.com/ge/en/issues/work/world-mental-health-day.html) | International survey / analysis | Check the exact geography and whether figures are country-specific or drawn from a global sample. |
 | R031 | [Deloitte: World Mental Health Day, North America edition](https://www.deloitte.com/na/en/issues/work/world-mental-health-day.html) | International survey / analysis | Check North American coverage, sample, year, and the source of time-off and disclosure figures. |
-\n## 8. Themes to investigate
+
+| R032 | [The Hindu: Why are more social-media posts being taken down in India?](https://www.thehindu.com/videos/why-are-more-social-media-posts-being-taken-down-in-india-the-hindu-explains/article71783423.ece) | Video explainer / journalism | Identify the underlying government data, time period, and definitions for reported takedowns. |
+| R033 | [YouTube video on India's proposed online-safety framework](https://www.youtube.com/watch?v=RODwRH7Co6A&t=92) | Video commentary / news | Trace claims to the official draft and verify the minister's statements and proposal status. |
+| R034 | [YouTube video on India's online-safety proposals](https://www.youtube.com/watch?v=oEY0ZiNhnZI) | Video commentary / news | Identify publisher, date, cited documents, and which measures are proposed versus operative. |
+| R035 | [Indian Express: Explainer on India's proposed online-safety rules](https://indianexpress.com/article/explained/explained-sci-tech/india-sweeping-online-safety-proposals-details-11020500/) | Journalism / policy explainer | Use as a guide to the draft, then verify every legal claim against the official text. |
+| R036 | [Times of India: Ban, regulate or reform social media for under-15s?](https://timesofindia.indiatimes.com/india/ban-regulate-or-reform-social-media-under-15s-the-india-question/articleshow/128918054.cms) | Journalism / policy debate | Check the status and exact details of state-level proposals and distinguish age limits from classroom phone restrictions. |
+| R037 | [National Herald: Blocking orders and India's Sahyog portal](https://www.nationalheraldindia.com/national/one-blocking-order-every-68-seconds-indias-social-media-takedowns-surge-sahyog-portal-social-media-censorship) | Journalism / analysis | Trace the March–July figure to official records; verify what counts as an order and what content or accounts were affected. |
+| R038 | [YouTube video on the reported two-hour takedown rule](https://www.youtube.com/watch?v=mttNpPYkX84&t=99) | Video commentary / news | Verify the legal amendment, applicable request categories, effective date, and exact compliance obligation. |
+| R039 | [Vision IAS video on India's reported two-hour takedown rule](https://www.facebook.com/visionias.upsc/videos/indias-new-2-hour-rule-could-change-your-social-media-feed-indias-new-2-hour-tak/1561700222106164/) | Educational video / commentary | Treat as a secondary explainer; verify against the notified rules and official text. |
+| R040 | [YouTube video on creator copyright-strike concerns](https://www.youtube.com/watch?v=9Qr8Fm_zJNs) | Video commentary | Identify the case and evidence; distinguish individual disputes from systemic prevalence. |
+| R041 | [Times of India post on creator-economy concerns](https://www.facebook.com/TimesofIndia/posts/india-has-over-40-lakh-content-creators-bjp-mp-raghav-chadha-raised-the-issue-of/1646496294191218/) | Social-media post / journalism lead | Locate the parliamentary statement and verify the creator-count estimate and specific complaint. |
+
+## 8. Themes to investigate
 
 These are research directions, not conclusions or claims about Gen Z.
 
@@ -289,4 +338,6 @@ See the source register in Section 7. Add complete bibliographic details, author
 |---|---|---|
 | V001 | 2026-12-31 | Created the initial research-record structure. |
 | V002 | 2026-12-31 | Added the first supplied overview as preliminary research leads, a source register, verification questions, and provisional findings. |
-| V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |\n| V004 | 2026-12-31 | Added the supplied India-versus-global comparison, structural-driver discussion, comparability cautions, provisional finding F006, and source leads R023–R031. |
+| V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |
+| V004 | 2026-12-31 | Added the supplied India-versus-global comparison, structural-driver discussion, comparability cautions, provisional finding F006, and source leads R023–R031. |
+| V005 | 2026-12-31 | Added social-media platform failures, online harms, India's proposed and reported regulatory developments, verification safeguards, provisional finding F007, and source leads R032–R041. |
