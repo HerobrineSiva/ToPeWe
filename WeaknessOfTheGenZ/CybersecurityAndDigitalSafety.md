@@ -43,6 +43,33 @@ These are tendencies used to explain two different capability areas, not fixed p
 
 **Attacks exploit routine habits:** Social engineering can exploit rushed notifications, familiar-looking login pages, impersonated support accounts, urgency, and trust in known brands. Attacks need not depend on a novel technical flaw; they may manipulate ordinary human decisions.
 
+### 2.3 Inspection of the IJSRT article page (CYS-001)
+
+The supplied article-page text gives the following bibliographic details:
+
+- Authors: J. Anurushmitha, D. Nikhitha, and J. P. Pramod.
+- Journal: *International Journal of Scientific Research and Technology*.
+- Volume 03, Issue 03; article ID IJSRT/260402130; pages 159–167.
+- DOI: 10.5281/zenodo.18928049.
+- The page lists receipt on 24 February 2026, acceptance on 26 February 2026, and publication on 10 March 2026.
+- The authors are affiliated with Stanley College of Engineering & Technology for Women, Hyderabad, Telangana, India.
+
+**What the article page says:** Its abstract and introduction discuss the difference between frequent technology use and cybersecurity awareness, alongside oversharing, privacy settings, peer pressure, phishing, scams, identity theft, malware, cyberbullying, and data breaches. The literature review names earlier work on cybercognition, risky online behaviour, privacy, and awareness education. The page recommends practical education, workshops, simulations, and cooperation among educational institutions, families, governments, and technology companies.
+
+**Methodology claims shown on the page:** The page says the study uses a mixed-method approach combining a structured online survey, online-behaviour data analysis, and a literature review. It further states that an online survey involved 500 Gen Z respondents aged 15–26, circulated through university networks and social-media groups/apps, using what it calls “convenience sampling” stratified by gender, age group, and education. It also reports a 30-person pilot to test clarity and reliability.
+
+**Important unresolved issues:**
+
+1. The journal page labels the item **“Review Paper”**, while its methodology section describes a survey and online-behaviour analysis. This classification and design need clarification.
+2. The abstract defines Gen Z as approximately ages 15–25 in 2025, but the survey description gives ages 15–26. The population definition is therefore inconsistent on the page.
+3. The page does not show survey questions, operational definitions, demographic counts, recruitment details, response rate, online-behaviour data source, analysis procedure, reliability results, ethics/consent information, or outcome tables.
+4. No results or discussion section with the claimed survey findings is visible in the supplied article-page text. The stated sample of 500 must not be presented as a verified result or representative estimate.
+5. “Convenience sampling” and “stratified” are both used to describe recruitment, but the page does not explain how those procedures were combined or implemented.
+6. The reference list needs bibliographic checking against the original publications. The page alone does not establish that every cited title, year, volume, issue, or page range is accurate, nor that each source supports the sentence attributed to it.
+7. Broad statements comparing Gen Z with Millennials, or describing Gen Z as impulsive, less socially interactive, or prone to oversharing, are not supported by comparative data in the visible page text. Treat these as author assertions, not established generational facts.
+
+**How to use this source:** It is useful as a starting point for concepts and research questions. Until the full paper and its underlying methods/results can be checked, cite it as an article-page discussion or review-paper source, not as proof that 500 respondents demonstrated a particular cybersecurity weakness. Do not generalise its claims to all Gen Z users or to India as a whole.
+
 ## 3. Online exposure risks
 
 ### 3.1 Account and personal-data compromise
@@ -184,7 +211,7 @@ Exercises should be ethical, consent-based, and designed not to expose real stud
 
 | ID | Source | Type and use | Verification note |
 |---|---|---|---|
-| CYS-001 | [Anurushmitha, Nikhitha & Pramod, *Cyber Security Awareness Among Genz*, International Journal of Scientific Research and Technology, 3(3), 159–167 (2026)](https://www.ijsrtjournal.com/article/cyber-security-awareness-among-genz) | Journal article; central source for digital familiarity versus cyber-safety awareness, oversharing, peer pressure, phishing, scams, identity theft, malware, cyberbullying, and data breaches. DOI: [10.5281/zenodo.18928049](https://doi.org/10.5281/zenodo.18928049). | Journal page lists received 24 February 2026, accepted 26 February 2026, and published 10 March 2026. The Zenodo record identifies it as a review paper. Inspect the complete PDF for methods, sample, measures, and limitations. |
+| CYS-001 | [Anurushmitha, Nikhitha & Pramod, *Cyber Security Awareness Among Genz*, International Journal of Scientific Research and Technology, 3(3), 159–167 (2026)](https://www.ijsrtjournal.com/article/cyber-security-awareness-among-genz) | Journal article; central source for digital familiarity versus cyber-safety awareness, oversharing, peer pressure, phishing, scams, identity theft, malware, cyberbullying, and data breaches. DOI: [10.5281/zenodo.18928049](https://doi.org/10.5281/zenodo.18928049). | Journal page lists received 24 February 2026, accepted 26 February 2026, and published 10 March 2026. The page labels it a **Review Paper**, but its methodology section also claims a mixed-method study and a 500-person survey. The page does not provide the survey results, instruments, demographic breakdown, or online-behaviour dataset. See the source audit in Section 2.3; do not treat its stated sample as verified empirical evidence until the complete paper is inspected. |
 | CYS-002 | [Zenodo record 18928049](https://zenodo.org/records/18928049) | Repository record and downloadable paper metadata for CYS-001. | Same paper as CYS-001, not an independent second study. |
 | CYS-003 | [Nuffield Foundation, *What Gen Z do online and why, matters more than screentime* (22 October 2025)](https://www.nuffieldfoundation.org/news/what-gen-z-do-online-and-why-matters-more-than-screentime) | UK research synthesis and qualitative research summary; supports the reported 81% exposure to potentially AI-generated false or misleading information among 18–24-year-olds, alongside risks and benefits of digital life. | The statistic measures reported exposure, not belief or victimisation. Preserve the UK age group and source wording. This source is also listed in the parent research record as R053. |
 | CYS-004 | [Multimedia Marketing Group, *Gen Z's Fear of Online Exposure: New Research Highlights Internet Security Concerns* (16 October 2023)](https://mmg-1.com/gen-zs-fear-of-online-exposure-new-research-highlights-internet-security-concerns/) | Secondary summary of Malwarebytes Labs research on online exposure fears, password reuse, MFA, password managers, and privacy concerns. | Trace figures and claims to the original Malwarebytes Labs report and check its sample, geography, and question wording. |
@@ -214,3 +241,4 @@ The central distinction is that **being comfortable online and being safe online
 |---|---|---|
 | V001 | 2026-12-31 | Created a supplementary note from the supplied overview; organised cybersecurity risks, practical habits, awareness approaches, verification questions, and source-quality cautions. |
 | V002 | 2026-12-31 | Added the conceptual comparison between digital familiarity and cybersecurity competence, explained why the gap matters, expanded account/permission and verification practices, and registered the additional user-supplied academic and practitioner source leads. |
+| V003 | 2026-12-31 | Inspected the supplied full article-page text for CYS-001; recorded its bibliographic details, stated 500-person survey and 30-person pilot, and flagged the review-paper/mixed-method classification conflict, age-range inconsistency, missing results and methodological details, and reference-verification needs. |
