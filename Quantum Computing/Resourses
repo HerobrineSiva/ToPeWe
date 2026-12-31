@@ -1,2 +1,52 @@
-Resoures Pack Abreavations:
-Video V01 : https://www.youtube.com/watch?v=B3U1NDUiwSA
+# Quantum Computing Resources
+
+A collection of learning resources referenced by the Quantum Computing topic.
+
+## V01 — Original video resource
+
+- Video: https://www.youtube.com/watch?v=B3U1NDUiwSA
+- Original identifier: V01
+- Note: Preserved from the original ToPeWe resource file. Review the video against current technical references before relying on specific claims.
+
+## Q001 — IBM: What is Quantum Computing?
+
+- Publisher: IBM
+- Resource: https://www.ibm.com/think/topics/quantum-computing
+- Use: Introductory explanation of qubits, superposition, entanglement, interference, hardware, and limitations.
+
+## Q002 — IBM: What is a Qubit?
+
+- Publisher: IBM
+- Resource: https://www.ibm.com/think/topics/qubit
+- Use: Basic qubit concepts and physical implementations.
+
+## Q003 — NIST: Quantum Computing Explained
+
+- Publisher: National Institute of Standards and Technology
+- Resource: https://www.nist.gov/quantum-information-science/quantum-computing-explained
+- Use: Independent explanation of quantum computing, measurement limitations, and hardware challenges.
+
+## Q004 — IBM Quantum Learning: Quantum Computing Fundamentals
+
+- Publisher: IBM Quantum
+- Resource: https://quantum.cloud.ibm.com/learning/en/courses/quantum-business-foundations/quantum-computing-fundamentals
+- Use: Introductory learning material on qubits, superposition, entanglement, and interference.
+
+## Q005 — Google Research: Sycamore experiment
+
+- Publisher: Google Research
+- Resource: https://research.google/pubs/quantum-supremacy-using-a-programmable-superconducting-processor/
+- Use: Original research publication describing the 2019 Sycamore sampling experiment.
+
+## Q006 — Nature paper: Quantum supremacy using a programmable superconducting processor
+
+- Authors: Frank Arute and colleagues
+- Journal: Nature, volume 574, pages 505–510 (2019)
+- DOI: https://doi.org/10.1038/s41586-019-1666-5
+- Use: Primary research source for the specific Sycamore benchmark and its reported classical comparison.
+
+## Research note
+
+Use primary research and independent technical explanations when possible. Vendor educational pages can be useful for learning, but performance claims should be checked against the underlying research and the best available classical comparisons.
+
+When adding a resource, record its title, author or organisation, publication date, URL or DOI, source type, and the specific concept it supports.
