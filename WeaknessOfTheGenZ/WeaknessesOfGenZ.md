@@ -125,6 +125,44 @@ The following figures and interpretations were supplied as a second research ove
 - “Gen Z” birth-year boundaries vary by source. Record the definition used in each study instead of assuming one universal range.
 
 
+
+### 5.5 India and global comparison: mental-health pressures
+
+A third research overview was supplied on 2026-12-31. It compares reported workplace, education, and treatment-access pressures in India with selected global or Western survey findings.
+
+**Evidence status:** The figures below are recorded as supplied research leads. They have not all been traced to original datasets or checked for comparable definitions, survey years, sample frames, or denominators. They must not yet be treated as a like-for-like India-versus-global comparison.
+
+#### Side-by-side claims supplied
+
+| Metric | India-specific claim supplied | Global claim supplied | Verification issue |
+|---|---|---|---|
+| Workplace burnout | 59% of Indian employees report burnout symptoms; 58% of Gen Z knowledge workers report burnout within a 12-month period. | 47% of Gen Z workers globally report burnout, compared with 20% across all employee age groups. | Confirm survey providers, populations, dates, and whether “burnout symptoms” and “burned out” use the same measure. |
+| Attrition and quiet quitting | 47% of Indian Gen Z professionals plan to leave within two years; 73% reportedly engage in “quiet quitting”. | 75% of Gen Z workers in a Western survey cite mental health as a reason for leaving a role; 36% of frontline Gen Z staff plan to quit over well-being. | Intentions, past exits, and quiet quitting are different outcomes. Check exact question wording and geography. |
+| Working hours | Average Indian workers reportedly work 45.7–49 hours per week; 72% reportedly exceed the legal 48-hour threshold. | 48% of stressed global Gen Z workers reportedly identify long hours as a major job stressor. | An average-hours statistic cannot be directly compared with a stressor-perception statistic. Check occupation mix, survey method, and legal context. |
+| Academic and exam pressure | 47%–60% of Indian college students reportedly experience anxiety or depression symptoms; student suicides reportedly reached 14,488 in 2024, an 80% increase over a decade and 7.6% of national suicides. | A high-stakes exam-failure study reportedly found 44% lower odds of higher-education enrolment and 21% higher likelihood of psychological diagnosis over five years. | Student distress estimates may use different screening tools and samples. Suicide counts are population-level statistics and cannot be attributed to exam pressure without cause-specific evidence. The exam study's population and effect measures need checking. |
+| Unmet treatment and stigma | More than 80% of young Indians with mental-health conditions reportedly do not seek professional help; 77% cite therapy cost, 74% lack of insurance coverage, and 55% social stigma. | Gen Z reportedly are 1.6–1.8 times more likely than Millennials to go without behavioural-health treatment; 25% cite cost as the primary barrier. | Verify age definitions, denominators, care-seeking definitions, and whether percentages refer to all respondents or only people reporting unmet need. |
+
+#### India-specific structural drivers proposed for investigation
+
+1. **High-stakes entrance-exam bottlenecks:** The supplied overview points to JEE, NEET, and UPSC as examples of competitive selection pathways. It cites NCRB-linked reporting that student suicides rose from 8,068 in 2014 to 14,488 in 2024. This is a serious trend to investigate, but the aggregate count does not prove that exam pressure caused those deaths. The cited reporting also notes broader family, illness, and social pressures.
+2. **Early-career culture shock and overwork:** The supplied material reports that Gen Z represents roughly 26%–28% of India's workforce; nearly six in ten HR leaders identify employees in their first two years as especially likely to exit; 68% cite a mismatch between job promises and workplace reality, and 59% cite a lack of flexibility. Verify the underlying Great Place To Work India report and distinguish HR-leader perceptions from employee-level outcomes.
+3. **Treatment gaps despite awareness:** The supplied material cites a Fiama–Nielsen survey reporting that 82% of Gen Z respondents believe people miss early mental-health symptoms and 71% push themselves toward burnout to meet societal standards of success. These are reported beliefs or self-reports, not clinical prevalence estimates. The claim that more awareness has not translated into accessible care needs separate evidence on service availability, affordability, and utilisation.
+
+#### Global structural drivers proposed for investigation
+
+1. **Financial anxiety:** Deloitte survey material is cited for long-term financial future (48%), family welfare (46%), and day-to-day living costs (43%) ranking above work itself (35%) as sources of severe anxiety. Confirm the survey population and question wording before comparing these percentages.
+2. **Presenteeism and disclosure barriers:** Deloitte material is cited for 71%–74% of Gen Z employees needing time off for stress, while only 41%–43% take time off; roughly one in five reportedly gives another reason to avoid workplace stigma. Verify whether these figures come from the same survey wave and whether “needing time off” measures a felt need or a clinical recommendation.
+
+#### Interpretation and comparison safeguards
+
+- The comparison combines employee surveys, student surveys, administrative suicide statistics, and studies of exam outcomes. These are different evidence types and should not be merged into a single score or ranking.
+- “Global” and “Western” are not interchangeable populations. A survey from selected countries or employers should be labelled by its actual coverage.
+- Workplace burnout, intention to quit, actual turnover, quiet quitting, stress, and mental-health diagnoses are distinct concepts.
+- Student anxiety/depression screening results are not equivalent to confirmed clinical diagnoses.
+- Suicide statistics require careful, non-sensational interpretation. Aggregate trends cannot identify an individual's cause of death or establish that one factor caused the trend.
+- Long working hours may be shaped by sector, occupation, income, enforcement, and employment arrangements. Do not assume every Indian worker or Gen Z employee has the same experience.
+- Economic uncertainty, housing affordability, digital fatigue, academic competition, work culture, and treatment access may interact. The supplied comparison does not establish the relative causal contribution of each factor.
+
 ## 6. Findings register
 
 Do not mark a claim as established merely because it appears in an article, video, or commentary. Record the source, population, method, and limitations first.
@@ -135,7 +173,7 @@ Do not mark a claim as established merely because it appears in an article, vide
 | F002 | Economic conditions may delay or obstruct traditional adult milestones. | Initial source leads R006–R008 | Not yet established | Not assessed | Compare economic indicators across generations and countries. |
 | F003 | AI may reshape entry-level work available to young adults. | Initial source leads R007–R008 | Not yet established | Not assessed | Separate exposure to automation from demonstrated job displacement. |
 | F004 | Workplace expectations, institutional trust, and online activism may create distinct challenges. | Initial source leads R009–R011 | Not yet established | Not assessed | Seek representative surveys and case studies. |
-| F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |
+| F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |\n| F006 | India-specific academic, workplace, and treatment-access conditions may differ from selected global patterns, while financial anxiety and workplace stress are reported internationally. | Initial source leads R023–R031 | India and selected international survey populations; not yet verified | Not assessed | Figures are not directly comparable until definitions, samples, years, and denominators are checked. |
 
 ## 7. Source register
 
@@ -171,7 +209,17 @@ These are the links supplied with the initial overview. The descriptions below i
 | R021 | [Annie E. Casey Foundation: Generation Z and mental health](https://www.aecf.org/blog/generation-z-and-mental-health) | Secondary data summary | Trace the 20% and 42% figures to the original federal datasets and identify their age groups and years. |
 | R022 | [McKinsey: Behavioural-health challenges facing Generation Z](https://www.mckinsey.com/industries/healthcare/our-insights/addressing-the-unprecedented-behavioral-health-challenges-facing-generation-z) | Healthcare analysis / survey summary | Verify the 1.6–1.8 comparison and cost-barrier denominator against the underlying data. |
 
-## 8. Themes to investigate
+### Additional source leads supplied on 2026-12-31 (India and global comparison)\n\n
+| R023 | [Frontline: Student suicides, academic pressure, and NCRB data](https://frontline.thehindu.com/social-issues/social-justice/societyeducationstudent-suicides-india-academic-pressure-ncrb/article71527896.ece) | Journalism citing administrative data | Verify NCRB tables, years, category definitions, and the article's interpretation. Aggregate suicide data does not establish exam pressure as the cause. |
+| R024 | [Nema Club: Gen Z mental-health commentary](https://www.nemaclub.com/post/why-gen-z-is-going-into-depression-more-the-real-reasons-nobody-talks-about) | Commentary / secondary source | Trace every statistic to original research; do not treat commentary as primary evidence. |
+| R025 | [YouTube video supplied with the India comparison](https://www.youtube.com/watch?v=qnDSmx9KFaw) | Video commentary | Identify creator, publication date, cited sources, and original evidence. |
+| R026 | [Indian Express: Gen Z workforce and retention reporting](https://indianexpress.com/article/education/gen-z-workforce-india-2030-hr-retention-great-place-to-work-report-employee-motivation-attrition-10973901/) | Journalism / report summary | Locate the underlying Great Place To Work India report and check the HR-leader sample and survey wording. |
+| R027 | [Free Press Journal: Burnout and Gen Z workforce share](https://www.freepressjournal.in/education/13-employees-report-high-burnout-as-gen-z-nearly-doubles-its-share-of-indias-workforce-to-26-study) | Journalism / report summary | Trace burnout percentages and workforce-share estimates to their original report. |
+| R028 | [Deloitte: World Mental Health Day and workforce well-being](https://www.deloitte.com/global/en/issues/work/world-mental-health-day.html) | International survey / analysis | Confirm survey wave, country coverage, age definitions, and denominators for global Gen Z claims. |
+| R029 | [NDTV: Fiama–Nielsen survey on Gen Z mental-health concerns in India](https://www.ndtv.com/lifestyle/world-mental-health-day-2024-21-of-gen-z-in-india-believe-that-work-life-imbalance-is-contributing-to-their-mental-health-concerns-states-survey-6759384) | Journalism / survey summary | Find the original survey report; distinguish respondents' beliefs from clinical prevalence. |
+| R030 | [Deloitte: World Mental Health Day, Germany edition](https://www.deloitte.com/ge/en/issues/work/world-mental-health-day.html) | International survey / analysis | Check the exact geography and whether figures are country-specific or drawn from a global sample. |
+| R031 | [Deloitte: World Mental Health Day, North America edition](https://www.deloitte.com/na/en/issues/work/world-mental-health-day.html) | International survey / analysis | Check North American coverage, sample, year, and the source of time-off and disclosure figures. |
+\n## 8. Themes to investigate
 
 These are research directions, not conclusions or claims about Gen Z.
 
@@ -241,4 +289,4 @@ See the source register in Section 7. Add complete bibliographic details, author
 |---|---|---|
 | V001 | 2026-12-31 | Created the initial research-record structure. |
 | V002 | 2026-12-31 | Added the first supplied overview as preliminary research leads, a source register, verification questions, and provisional findings. |
-| V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |
+| V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |\n| V004 | 2026-12-31 | Added the supplied India-versus-global comparison, structural-driver discussion, comparability cautions, provisional finding F006, and source leads R023–R031. |
