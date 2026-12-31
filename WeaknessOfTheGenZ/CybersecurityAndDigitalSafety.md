@@ -22,6 +22,27 @@ A person may navigate apps, social platforms, games, and online services confide
 
 The 2026 paper *Cyber Security Awareness Among Genz* discusses this distinction and identifies oversharing, social-media incentives, peer pressure, limited formal cyber-safety education, and overconfidence in technical ability as possible vulnerabilities. Its article page describes a mixed-method approach involving an online survey, online-behaviour data analysis, and literature review. The available summary is not enough to establish how representative its sample is or how each result was measured. Treat its claims as a research lead until the full paper's methods and results are examined.
 
+### 2.1 Digital familiarity versus cybersecurity competence
+
+The following comparison organises the distinction supplied for this research. It is a conceptual framework, not a validated psychometric scale.
+
+| Attribute | Digital familiarity | Cybersecurity competence |
+|---|---|---|
+| Core focus | Usability, speed, convenience, and completing digital tasks. | Risk management, privacy, threat recognition, and defensive action. |
+| Typical skills | Navigating apps, managing cloud files, creating social content, and using office tools. | Identifying phishing, configuring MFA, recognising social engineering, and managing permissions. |
+| Mental model | “How do I make this tool work for me right now?” | “How could this tool be exploited, and where does my data go?” |
+| Risk attitude | May prioritise convenience and assume familiar interfaces are safe. | Checks links, senders, permissions, and requests before acting. |
+
+These are tendencies used to explain two different capability areas, not fixed personality types. A digitally familiar person can also be highly security-conscious, and a person with limited app fluency can still follow strong security practices. Cybersecurity competence should be assessed through knowledge and behaviour, not inferred from age or screen time.
+
+### 2.2 Why the gap matters
+
+**The “digital native” assumption:** Growing up with smartphones or spending substantial time online can build interface familiarity, but does not automatically teach threat modelling, privacy judgement, or secure account practices. Smooth use of email or payment apps does not by itself demonstrate the ability to recognise spoofed domains, session theft, or data-broker practices.
+
+**False confidence:** Familiarity may lead some users to underestimate risk, overshare, reuse passwords for convenience, or approve security prompts without checking them. These are hypotheses and behaviours to measure, not traits to attribute to an entire generation.
+
+**Attacks exploit routine habits:** Social engineering can exploit rushed notifications, familiar-looking login pages, impersonated support accounts, urgency, and trust in known brands. Attacks need not depend on a novel technical flaw; they may manipulate ordinary human decisions.
+
 ## 3. Online exposure risks
 
 ### 3.1 Account and personal-data compromise
@@ -73,15 +94,23 @@ The following are general cybersecurity and digital-well-being practices. They a
 - Review active sessions, recovery methods, and connected third-party applications.
 - Never share one-time passwords, authentication codes, or recovery codes with callers or message senders.
 
-### 4.2 Pause before clicking, sharing, or responding
+### 4.2 Question default settings and permissions
 
-- Treat unexpected links, attachments, prize claims, investment offers, and urgent account warnings as untrusted until independently verified.
+- Review app permissions and remove access that is not needed for the app's function.
+- Check cloud-file and folder sharing links, especially links set to public or “anyone with the link”.
+- Review privacy and audience settings rather than assuming defaults are restrictive.
+- Check account recovery methods and third-party application access periodically.
+
+### 4.3 Pause before clicking, sharing, or responding
+
+- Treat unexpected links, QR codes, attachments, prize claims, investment offers, and urgent account warnings as untrusted until independently verified.
 - Verify requests through a known official website, app, or contact channel rather than replying to the suspicious message.
+- Never disclose an OTP, password, or recovery code to someone who contacts you.
 - Check whether a form genuinely needs the personal data it requests.
 - Avoid posting live location or sensitive identifying details publicly.
-- Review audience and privacy settings, while remembering that private posts can still be copied or redistributed.
+- Remember that private posts can still be copied or redistributed.
 
-### 4.3 Verify media and claims
+### 4.4 Verify media and claims
 
 - Check the original source, date, context, and independent reporting before sharing a viral claim.
 - Search for the earliest available upload or statement.
@@ -89,7 +118,7 @@ The following are general cybersecurity and digital-well-being practices. They a
 - Do not rely only on visual appearance or AI-detection tools to decide whether media is authentic.
 - Be especially careful with financial advice, emergency claims, impersonation, and content designed to provoke outrage or urgency.
 
-### 4.4 Set boundaries around digital exposure
+### 4.5 Set boundaries around digital exposure
 
 - Mute non-essential notifications and use focus or sleep settings.
 - Keep devices away from the bed when notifications or scrolling regularly disrupt sleep.
@@ -131,15 +160,17 @@ Exercises should be ethical, consent-based, and designed not to expose real stud
 1. How does the paper define Gen Z, and what is its actual sample size, sampling method, geography, and age distribution?
 2. Does the paper measure cybersecurity knowledge, self-reported behaviour, observed behaviour, or actual security outcomes?
 3. What evidence supports the claim that digital confidence creates a false sense of security?
-4. Which risks are most common in India, and how do they differ by age, gender, education, income, and platform?
-5. How common are password reuse, MFA non-adoption, phishing victimisation, oversharing, and scam exposure in comparable population surveys?
-6. Which awareness interventions produce measurable improvements in behaviour, not just short-term knowledge?
-7. How should schools teach privacy, account security, media literacy, and help-seeking without relying on fear or blame?
-8. How do online safety risks and digital well-being interact, and where should they be studied separately?
+4. Can digital familiarity and cybersecurity competence be measured separately with reliable assessment instruments?
+5. Which risks are most common in India, and how do they differ by age, gender, education, income, and platform?
+6. How common are password reuse, MFA non-adoption, phishing victimisation, oversharing, and scam exposure in comparable population surveys?
+7. Which awareness interventions produce measurable improvements in behaviour, not just short-term knowledge?
+8. How should schools teach privacy, account security, media literacy, and help-seeking without relying on fear or blame?
+9. How do online safety risks and digital well-being interact, and where should they be studied separately?
 
 ## 7. Evidence and interpretation safeguards
 
 - The phrase **“digital native”** describes exposure or familiarity, not guaranteed skill or sound judgement.
+- The comparison in Section 2.1 is a conceptual distinction, not a validated scale or a claim that all users fit one of two categories.
 - Do not equate self-reported awareness with secure behaviour.
 - Do not equate exposure to misinformation with believing or sharing it.
 - Do not equate being targeted by a scam with being careless.
@@ -159,7 +190,12 @@ Exercises should be ethical, consent-based, and designed not to expose real stud
 | CYS-004 | [Multimedia Marketing Group, *Gen Z's Fear of Online Exposure: New Research Highlights Internet Security Concerns* (16 October 2023)](https://mmg-1.com/gen-zs-fear-of-online-exposure-new-research-highlights-internet-security-concerns/) | Secondary summary of Malwarebytes Labs research on online exposure fears, password reuse, MFA, password managers, and privacy concerns. | Trace figures and claims to the original Malwarebytes Labs report and check its sample, geography, and question wording. |
 | CYS-005 | [Science News Explores, online safety tips](https://www.snexplores.org/article/top-10-tips-for-best-online-experiences) | General educational advice lead for safer online behaviour. | Advice source, not evidence of Gen Z-specific prevalence or intervention effectiveness. |
 | CYS-006 | [Kauvery Hospital, commentary on chronic online activity and Gen Z health](https://www.kauveryhospital.com/blog/psychiatry/can-being-chronically-online-affect-gen-zs-health/) | Health commentary lead for possible links between persistent online activity and well-being. | Secondary health communication. Trace claims to peer-reviewed research and clinical guidance before using as evidence. |
-| CYS-007 | [YouTube video supplied with the overview](https://www.youtube.com/watch?v=QljuSlFzYbM&t=45) | Video source supplied by the user. | Identify the creator, publication date, evidence, and claims before relying on it. |
+| CYS-007 | [YouTube video supplied with the first overview](https://www.youtube.com/watch?v=QljuSlFzYbM&t=45) | Video source supplied by the user. | Identify the creator, publication date, evidence, and claims before relying on it. |
+| CYS-008 | [Teesside University repository PDF supplied with the comparison](https://research.tees.ac.uk/ws/files/4184386/620760.pdf) | Academic source lead relevant to digital literacy and online security. | Inspect the full paper's title, authors, publication details, research design, and exact claims before citing findings. |
+| CYS-009 | [Emerald: *The role of digital literacy and digital data*](https://www.emerald.com/oir/article/48/5/983/1220730/The-role-of-digital-literacy-and-digital-data) | Scholarly article lead concerning digital literacy and digital data. | Verify complete bibliographic metadata and inspect the paper before attributing a specific conclusion. |
+| CYS-010 | [WorkNest: Seven pillars framework for cybersecurity practices](https://worknest.com/blog/seven-pillars-framework-a-new-era-for-cybersecurity-practices) | Practitioner commentary/framework lead for cybersecurity practices. | Secondary practitioner source; identify the framework's origin and distinguish recommendations from empirical evidence. |
+| CYS-011 | [YouTube video supplied with the follow-up overview](https://www.youtube.com/watch?v=EmEvd-6H18U) | Video source supplied by the user. | Identify creator, publication date, and evidence before relying on its claims. |
+| CYS-012 | [JanBask Training: Decoding digital literacy](https://www.janbasktraining.com/blog/decoding-digital-literacy/) | Training-provider explainer on digital literacy. | Secondary educational source; use for terminology only after checking definitions and provenance. |
 
 ## 9. Relationship to the parent topic
 
@@ -177,3 +213,4 @@ The central distinction is that **being comfortable online and being safe online
 | Version | Date | Changes |
 |---|---|---|
 | V001 | 2026-12-31 | Created a supplementary note from the supplied overview; organised cybersecurity risks, practical habits, awareness approaches, verification questions, and source-quality cautions. |
+| V002 | 2026-12-31 | Added the conceptual comparison between digital familiarity and cybersecurity competence, explained why the gap matters, expanded account/permission and verification practices, and registered the additional user-supplied academic and practitioner source leads. |
