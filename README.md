@@ -115,9 +115,11 @@ The filenames below reflect the repository as it currently exists. In particular
 ToPeWe/
 ├── Industry-Ready Software Engineering/
 │   ├── Documentation Of Software Engineering
+│   ├── ReaderReference.md
 │   └── Resourses
 ├── Quantum Computing/
 │   ├── QuantumComputing
+│   ├── ReaderReference.md
 │   └── Resourses
 └── README.md
 ```
@@ -126,16 +128,18 @@ ToPeWe/
 
 ### Quantum Computing
 
-The existing record is **Week 001**, **Topic Code T001**, **Version V001**. It introduces quantum computing through sections on quantum mechanics, a science corner, superposition, qubits, structure/model, applications, and fun facts. Its resource collection includes a YouTube learning resource.
+The learning record is **Week 001**, **Topic Code T001**, **Version V002**. It has been reconstructed to correct foundational explanations of qubits, superposition, entanglement, measurement, hardware, applications, and cybersecurity, with limitations and references. The reader reference explains the technical vocabulary.
 
 - [Open the Quantum Computing notes](<./Quantum%20Computing/QuantumComputing>)
+- [Open the Quantum Computing reader reference](<./Quantum%20Computing/ReaderReference.md>)
 - [Open the Quantum Computing resources](<./Quantum%20Computing/Resourses>)
 
 ### Industry-Ready Software Engineering
 
-The existing research record, **“Analysis of Software Engineering Skills Gap in the Industry,”** discusses a 2022 paper by Deniz Akdur in *ACM Transactions on Computing Education*. The notes consider hard and soft skills, awareness of skillsets, “spoon-feeders,” “dump-stages,” and “overthinkers,” alongside personal reflections on developing technical and non-technical abilities.
+The research record has been reconstructed around Deniz Akdur's *Analysis of Software Engineering Skills Gap in the Industry*. It distinguishes the paper's reported findings from the learner's observations about technical and non-technical skills, self-awareness, and learning behaviours. The informal labels from the original notes are preserved with context and cautions.
 
-- [Open the software engineering documentation](<./Industry-Ready%20Software%20Engineering/Documentation%20Of%20Software%20Engineering>)
+- [Open the software engineering research record](<./Industry-Ready%20Software%20Engineering/Documentation%20Of%20Software%20Engineering>)
+- [Open the software engineering reader reference](<./Industry-Ready%20Software%20Engineering/ReaderReference.md>)
 - [Open the software engineering resources](<./Industry-Ready%20Software%20Engineering/Resourses>)
 
 These records are starting points in an evolving archive, not a prescribed sequence. Possible future areas include computer science, software engineering, AI and machine learning, quantum computing, cybersecurity, mathematics, physics, electronics, psychology, economics, scientific research, and other subjects discovered along the way. They are possibilities—not a required curriculum.
