@@ -3,7 +3,7 @@
 > **ToPeWe research record**  
 > Topic: Weaknesses of Gen Z  
 > Folder: `WeaknessOfTheGenZ/`  
-> Status: Research in progress
+> Status: Research compeleted
 
 ---
 
