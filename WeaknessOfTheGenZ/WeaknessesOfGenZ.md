@@ -369,6 +369,73 @@ These helplines are support and reporting routes, not substitutes for emergency 
 - Record the exact source URL, publication date, study design, sample, and denominator before adding numerical claims.
 
 
+### 5.9 Digital exposure, online risks, and digital well-being
+
+A seventh overview was supplied on 2026-12-31. It examines high connectivity alongside online risks, AI-generated misinformation, body image, digital fatigue, privacy, relationships, and young people's efforts to manage their digital lives.
+
+**Evidence status:** The broad theme is supported, but the statistics come from different countries, age groups, years, and methods. They must not be combined into one global Gen Z profile. Screen time alone is not a complete measure of digital well-being; activity, context, purpose, and effects matter.
+
+#### Connectivity and time online
+
+1. **India-specific connectivity:** India's Comprehensive Modular Survey: Telecom 2025, conducted by the National Statistical Office from January to March 2025, estimated that 97.1% of people aged 15–29 used a mobile phone in the preceding three months and 94.3% used the internet in that period. Mobile-phone ownership was estimated at 73.4% for this age group. These are India-wide estimates for ages 15–29, not Gen Z-only daily-access or smartphone-ownership figures. “Used” means at least once in the previous three months, not daily access (R052).
+2. **Social-media participation in the UK:** The Nuffield Foundation's 2025 analysis reports that 99% of 16–24-year-olds use social-media platforms. This is a UK statistic, not a global or Indian rate (R053).
+3. **Daily phone time:** Nuffield reports that 13–18-year-olds spend over 3.5 hours per day on phones on average, and 38% of 13–17-year-olds feel they spend too much time on devices. Keep the age bands and UK context attached (R053).
+4. **Global content-consumption and platform reach:** The supplied overview cites Human8 and Statista for estimates such as 7.2 hours of daily content consumption and YouTube reach around 96%. The populations, definitions, survey fieldwork, and denominators need checking before using these figures (R054–R055).
+
+#### Online risk, deception, and coercion
+
+5. **Snap Inc. Digital Well-Being Index:** Snap's 2025 Safer Internet Day release reports that 80% of 13–24-year-olds surveyed across six countries experienced at least one online risk in 2024. The countries included Australia, France, Germany, India, the UK, and the US. It reports that 59% had engaged with someone online who lied about their identity, 23% of 6,004 Gen Z respondents said they had been victims of sextortion, and 59% of 13–24-year-olds said they sought help after an online risk. India's Digital Well-Being Index score was 67, the highest among the six countries, unchanged from 2023. Snap commissioned the research, which covered online experiences across platforms rather than Snapchat alone, and used its own index methodology (R056).
+6. **Interpreting risk statistics:** “Experienced at least one online risk”, “engaged with someone who lied about their identity”, and “victim of sextortion” are different measures with different denominators. Do not add them together or describe them as the same event. Help-seeking does not necessarily mean effective support was obtained.
+
+#### AI, misinformation, and context
+
+7. **AI-generated false or misleading information:** Nuffield reports that 81% of 18–24-year-olds in its cited research had seen potentially AI-generated false or misleading information; 65% had seen content promoting violence, abuse, or hate. These are exposure measures, not proof that respondents believed or shared the material (R053).
+8. **Context collapse:** The supplied overview raises concern that screenshots and reposted clips can circulate without their original context. Treat this as a platform and media-literacy research question until supported by documented examples and relevant research.
+
+#### Mental health, body image, and digital fatigue
+
+9. **Body image:** Nuffield reports that 43% of 18–22-year-olds experienced negative effects on body image. This is a UK-context figure as reported in its analysis; check the underlying source and exact question wording before describing it as a clinical effect or universal Gen Z experience (R053).
+10. **Focus, comparison, and cyberbullying:** Nuffield reports that 46% of 14–24-year-olds said social media's addictive pull had reduced their ability to focus, nearly half of 14–22-year-olds felt other people's lives were better after using social media, and cyberbullying affected nearly four in ten 11–25-year-olds. These are distinct outcomes, not one composite measure (R053).
+11. **Digital exhaustion:** The supplied overview cites a 73% digital-exhaustion figure. Its original study, question wording, geography, and denominator were not established from the supplied material. Keep it unverified until the original source is located.
+12. **Sleep and depressive symptoms:** The overview links heavy use, especially above three hours per day, with sleep loss, cyberbullying, and depressive symptoms. These relationships require source-level review. Association does not establish that screen time alone caused an outcome; content type, time of use, prior distress, offline circumstances, and other confounders may matter.
+
+#### Benefits, relationships, and posting habits
+
+13. **Connection and belonging:** Nuffield reports that 72% of 13–17-year-olds say social media helps them feel closer to friends. It also describes digital spaces as places to sustain relationships, meet friends, learn, enjoy hobbies, and access support (R053).
+14. **Creative and educational uses:** Young people interviewed for the Nuffield work described using digital tools for music, study, entertainment, gaming, hobbies, and learning. Digital technology can support agency and participation as well as expose users to risk.
+15. **Close-circle sharing:** The supplied overview suggests some young people are moving away from public broadcasting towards close-friends lists, private chats, vague captions, blurred faces, and offline meetups. Human8 and the cited commentary are leads, not sufficient evidence of a generation-wide shift. Seek original survey findings and qualitative studies (R054, R057–R058).
+
+#### Privacy and data security
+
+16. **Privacy paradox:** The supplied Avast article proposes that young people may share some information conveniently while remaining concerned about account takeovers, location exposure, intimate images, and data leaks. This is a hypothesis; privacy attitudes vary by context and cannot be inferred from age alone. Verify the survey population, question wording, and sponsor (R059).
+
+#### Questions for further investigation
+
+- What proportion of Indian adolescents and young adults have daily internet access, smartphone ownership, and social-media accounts, broken down by age, gender, rural/urban location, and socioeconomic position?
+- How do access, ownership, use in the last three months, daily use, and almost-constant use differ across surveys?
+- Which online risks are most common in India, and how do reported experiences differ by age and gender?
+- How are identity deception, grooming, sextortion, cyberbullying, non-consensual imagery, scams, and AI-generated abuse defined and measured?
+- What does the Snap Digital Well-Being Index measure, and how does its score relate to independently measured safety and well-being?
+- What is the original source for the 73% digital-exhaustion figure and 7.2-hour content-consumption estimate?
+- Which forms of AI-generated misinformation do young people encounter, and how well can they identify manipulated or decontextualised content?
+- How do content type, time of use, social comparison, recommendation systems, and offline circumstances relate to sleep, attention, body image, and mental health?
+- What digital practices help young people sustain friendships, learn, create, and find support?
+- Are close-circle posting and reduced public sharing supported by representative longitudinal evidence, or mainly qualitative and commercial trend reports?
+- How do young people understand data privacy, location sharing, account security, and risks of sharing intimate images?
+- Which school, family, platform, and policy interventions improve safety without unnecessarily restricting beneficial access and expression?
+
+#### Interpretation safeguards
+
+- Do not use “Gen Z is always online” as a literal description of every person or as a substitute for measured access and usage data.
+- Keep country, age range, year, sample, and denominator attached to every percentage.
+- Distinguish mobile-phone use, smartphone ownership, internet access, social-media participation, daily use, and screen time.
+- Do not compare a national probability survey directly with a small qualitative study or commercial online panel without explaining the differences.
+- Do not equate exposure to misinformation with believing or sharing it, or online-risk exposure with victimisation.
+- Do not describe digital exhaustion, body-image concerns, or heavy use as clinical diagnoses.
+- Record positive uses and benefits as well as harms. Connectivity itself is not a generational weakness.
+- Prefer official Indian statistics for India-wide connectivity estimates and retain the survey's reference period and age band.
+
+
 ## 6. Findings register
 
 Do not mark a claim as established merely because it appears in an article, video, or commentary. Record the source, population, method, and limitations first.
@@ -383,6 +450,7 @@ Do not mark a claim as established merely because it appears in an article, vide
 | F006 | India-specific academic, workplace, and treatment-access conditions may differ from selected global patterns, while financial anxiety and workplace stress are reported internationally. | Initial source leads R023–R031 | India and selected international survey populations; not yet verified | Not assessed | Figures are not directly comparable until definitions, samples, years, and denominators are checked. |
 | F008 | Early exposure to pornography and self-reported difficulty cutting back are reported in a 2025 UK survey, while clinical frameworks distinguish problematic patterns from frequency alone. | LADbible/ResearchBods survey reporting and ICD-11 clinical descriptions (R043–R046) | UK survey respondents; clinical criteria are not Gen Z-specific | Not assessed | Do not infer population-wide addiction prevalence, causation, or India-wide rates. Distinguish use, frequent use, self-reported difficulty, distress, and CSBD. |
 | F009 | Exposure to substance-related social-media content and some measures of platform or problematic internet use are associated with substance-use outcomes in specific adolescent samples; online influence and access pathways warrant further study. | Adolescent social-media/substance-use studies (R048–R049) | US middle/high-school and California high-school samples | Not assessed | Observational associations do not prove causation or establish Gen Z or India-wide prevalence. Distinguish exposure, experimentation, current use, polysubstance use, and substance-use disorder. |
+| F010 | Digital life is widespread among young people and includes both meaningful benefits and measurable risks; reported online-risk exposure, misinformation exposure, body-image concerns, and digital-use pressures vary by population and measure. | Snap Inc. cross-country DWBI research, Nuffield Foundation analysis, and India's CMS: Telecom 2025 (R052–R056) | India 15–29 connectivity estimates; six-country 13–24 Snap sample; UK youth findings | Not assessed | Do not merge different countries, age bands, years, and denominators. High connectivity is not itself evidence of harm, and reported associations do not establish causation. |
 | F007 | Reported platform failures and online harms have contributed to debate over stronger social-media regulation in India, but the scale of harms and effects of proposed or recent rules require source-level verification. | Initial source leads R032–R037 | India; platform governance and youth safety | Not assessed | Separate proposed measures from operative law; verify takedown deadlines and blocking statistics using official documents and original disclosures. |
 
 ## 7. Source register
@@ -451,6 +519,14 @@ These are the links supplied with the initial overview. The descriptions below i
 | R049 | [E-cigarette and cannabis social media posts and adolescent substance use](https://pmc.ncbi.nlm.nih.gov/articles/PMC12188343/) | Peer-reviewed survey study with a longitudinal component | Includes 7,612 adolescents in California high schools across study components. Check which findings are longitudinal versus cross-sectional and retain the study's population and outcome definitions. |
 | R050 | [Press Information Bureau: Government information on de-addiction helpline 14446 and MANAS 1933](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247770&lang=1&reg=1) | Official Government of India release | Confirms the helpline numbers and describes integration of 14446 with MANAS 1933. Recheck current service details before publication. |
 | R051 | [Narcotics Control Bureau: Annual Report 2024](https://www.narcoticsindia.nic.in/Publication/ncb-annual-report-2024.pdf) | Official government annual report | Describes MANAS 1933 and its integration with 14446. Use the report's page-level details and current official sources when citing service arrangements. |
+| R052 | [Press Information Bureau: Results of Comprehensive Modular Survey: Telecom, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&lang=2&reg=3) | Official Ministry of Statistics & Programme Implementation release | Reports India's 2025 estimates for mobile use, mobile ownership, and internet use among ages 15–29. Use in the previous three months, not daily access. Survey covered 142,065 persons and used a stratified two-stage design. |
+| R053 | [Nuffield Foundation: What Gen Z do online and why, matters more than screentime](https://www.nuffieldfoundation.org/news/what-gen-z-do-online-and-why-matters-more-than-screentime) | Research foundation analysis / synthesis | Published 22 October 2025; discusses UK ages 14–24 and qualitative research with 50 young people across the four UK nations. Contains reported figures on social-media use, phone time, body image, AI misinformation, cyberbullying, focus, and social connection. Trace statistics to underlying datasets before secondary use. |
+| R054 | [Human8: Gen Z in 2025](https://www.wearehuman8.com/blog/gen-z-in-2025/) | Commercial research / trend report | Lead for global content-consumption and digital-habit estimates. Verify methodology, sample countries, age range, fieldwork, and denominator. |
+| R055 | [Statista: Gen Z internet and social-media use](https://www.statista.com/statistics/1446950/gen-z-internet-users-social-media-use/) | Statistical aggregator | Locate the original dataset, survey year, geography, and respondent base before using individual figures. |
+| R056 | [Snap Inc.: New Research: Online risk exposure rose in 2024, but so did Gen Z requests for help](https://values.snap.com/news/safer-internet-day-2025) | Company-commissioned cross-country research release | Published 10 February 2025. Six-country study including India; reports 80% risk exposure among ages 13–24, 59% identity deception, 23% sextortion victimisation among 6,004 Gen Z respondents, 59% help-seeking, and India's DWBI score of 67. Covers online experiences across platforms, not Snapchat alone. Review methodology and index construction. |
+| R057 | [Nuffield Foundation: Born connected: How Gen Z navigate their digital lives](https://www.nuffieldfoundation.org/) | Qualitative research lead | Nuffield's 2025 analysis refers to work with 50 young people across the four UK nations. Locate the full report for methods, themes, and quotations. |
+| R058 | [Medium: Why it's easier for Gen Z to show up online and what other generations can learn](https://medium.com/@victorianyanzi/why-its-easier-for-gen-z-to-show-up-online-and-what-other-generations-can-learn-36326f4f87c7) | Commentary | Treat observations about posting styles and generational behaviour as commentary, not representative evidence. Trace empirical claims to original studies. |
+| R059 | [Avast: Gen Z online privacy and security](https://blog.avast.com/gen-z-online-privacy-and-security-avast) | Company blog / survey lead | Verify survey design, sample, geography, date, sponsorship, and exact privacy questions before relying on broad claims. |
 | R041 | [Times of India post on creator-economy concerns](https://www.facebook.com/TimesofIndia/posts/india-has-over-40-lakh-content-creators-bjp-mp-raghav-chadha-raised-the-issue-of/1646496294191218/) | Social-media post / journalism lead | Locate the parliamentary statement and verify the creator-count estimate and specific complaint. |
 
 ## 8. Themes to investigate
@@ -530,3 +606,4 @@ See the source register in Section 7. Add complete bibliographic details, author
 | V007 | 2026-12-31 | Added the user-supplied Section 79 safe-harbour explainer as a supplementary legal research note, with statutory conditions, case-law leads, source-quality distinctions, and verification cautions. |
 | V008 | 2026-12-31 | Added the supplied pornography-use and compulsive-sexual-behaviour research lead; distinguished UK survey self-reports from clinical diagnosis, added ICD-11/DSM-5-TR context, and recorded the Madras High Court case with legal and evidence cautions. |
 | V009 | 2026-12-31 | Added the supplied online substance-use exposure research lead; separated observational associations from causation, added two adolescent study sources, documented India helpline details against official sources, and flagged unsupported product, illicit-market, mental-health, and “e-drugs” claims for verification. |
+| V010 | 2026-12-31 | Added digital exposure, online-risk, AI misinformation, digital well-being, privacy, and positive-use research notes; incorporated official Indian CMS: Telecom 2025 estimates and source-specific Snap/Nuffield findings with age, geography, denominator, and methodology cautions. |
