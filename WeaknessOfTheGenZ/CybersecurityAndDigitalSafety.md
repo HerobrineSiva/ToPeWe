@@ -3,7 +3,7 @@
 > **ToPeWe research record**  
 > Parent topic: Weaknesses of Gen Z  
 > Record type: Supplementary research note  
-> Status: Preliminary; source and methodology verification in progress  
+> Status: **Closed for now**; documentation complete, with optional source-level verification left open  
 > Last updated: 2026-12-31
 
 ---
@@ -235,6 +235,12 @@ The central distinction is that **being comfortable online and being safe online
 
 ---
 
+## 11. Closure status
+
+**This research entry is closed for now.** The supplied article has been documented, its visible claims and methodology description have been reviewed, and the key limitations have been recorded. No additional content is required to complete this documentation task.
+
+The underlying article's full methodology and results have not been independently verified. That remains an optional future research task, not a blocker for closing this entry. Reopen this record only if new evidence or a specific follow-up question makes further examination useful.
+
 ## 10. Revision history
 
 | Version | Date | Changes |
@@ -242,3 +248,4 @@ The central distinction is that **being comfortable online and being safe online
 | V001 | 2026-12-31 | Created a supplementary note from the supplied overview; organised cybersecurity risks, practical habits, awareness approaches, verification questions, and source-quality cautions. |
 | V002 | 2026-12-31 | Added the conceptual comparison between digital familiarity and cybersecurity competence, explained why the gap matters, expanded account/permission and verification practices, and registered the additional user-supplied academic and practitioner source leads. |
 | V003 | 2026-12-31 | Inspected the supplied full article-page text for CYS-001; recorded its bibliographic details, stated 500-person survey and 30-person pilot, and flagged the review-paper/mixed-method classification conflict, age-range inconsistency, missing results and methodological details, and reference-verification needs. |
+| V004 | 2026-12-31 | Marked this research entry closed for now: documentation is complete, and optional independent verification of the full article remains a non-blocking future task. |
