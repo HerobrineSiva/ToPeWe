@@ -108,6 +108,26 @@ Before relying on a source, consider:
 | MANAS | India's National Narcotics Helpline/platform, associated with the toll-free number 1933. Check current official NCB information for service details. |
 | Nasha Mukt Bharat Abhiyaan (NMBA) | Government of India's campaign addressing substance-use prevention, awareness, treatment, and rehabilitation. |
 
+## 11. Digital-life and online-safety terms
+
+| Term | Meaning |
+|---|---|
+| Digital well-being | A person's overall experience of technology use, including its effects on emotional, social, cognitive, and practical life. It includes benefits as well as risks. |
+| Digital Well-Being Index (DWBI) | Snap Inc.'s index based on respondents' reported online experiences and sentiment statements across five categories. It is a company-developed measure; check its methodology before comparing it with other well-being measures. |
+| Online-risk exposure | Reporting that one has encountered at least one defined risk online. It does not automatically mean the respondent became a victim or suffered harm. |
+| Identity deception / catfishing | Misrepresenting one's identity or using a false online persona to interact with others. Definitions vary by study and platform. |
+| Sextortion | Threatening to disclose intimate images or information to coerce someone, often for money, further images, or other demands. |
+| Cyberbullying | Bullying or harassment carried out through digital technologies. Study definitions differ in behaviour, repetition, duration, and age group. |
+| AI-generated misinformation | False or misleading material produced or altered using artificial-intelligence systems. Seeing such material does not prove that a person believed or shared it. |
+| Context collapse | The loss of original context when content is copied, clipped, screenshotted, or redistributed to audiences who do not know its original setting. |
+| Digital fatigue / exhaustion | A reported feeling of tiredness or overload associated with digital activity. It is not a single standard clinical diagnosis; check how each study defines and measures it. |
+| Screen time | Time spent using a screen or device. Measurement can include different activities and devices; it does not reveal content, purpose, or impact by itself. |
+| Smartphone ownership | Having or owning a smartphone under the definition used by a survey. It is not the same as access to a shared device or recent mobile-phone use. |
+| Internet use | Accessing the internet during a specified reference period. Always check whether a source measures any use, daily use, or almost-constant use. |
+| Social-media participation | Using social-networking or social-media platforms. It is not necessarily the same as daily use, active posting, or heavy use. |
+| Privacy paradox | A proposed gap between people's stated privacy concerns and their actual disclosure or data-sharing behaviour. It must be measured rather than assumed. |
+| Close-circle sharing | Sharing content with a restricted audience, such as a private group or close-friends list, rather than a broad public audience. |
+
 ## 7. Reference maintenance
 
 When a new abbreviation is introduced in the main research record, add it here with its full form and usage. Avoid reusing an identifier for a different record. If a term has multiple meanings, define the intended meaning in the context of this project.
