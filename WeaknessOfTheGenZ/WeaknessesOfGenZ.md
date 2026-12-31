@@ -206,6 +206,26 @@ The user supplied the full text of Soumyarendra Barik's *The Indian Express* exp
 - The article explicitly says the paper does **not** propose an outright withdrawal of safe-harbour protection. It quotes the paper as saying an OSP that meets applicable IT Act and other legal obligations would continue to receive exemption from liability.
 - The article says the paper does not clarify whether Section 79 of the IT Act would be amended or how safe-harbour protections would apply across different OSP categories.
 
+**Section 79 background supplied for this research**
+
+A separate user-supplied explainer describes Section 79 of the Information Technology Act, 2000 as India's conditional safe-harbour provision for intermediaries. The following is recorded as a legal research note, not as a substitute for reading the current statutory text, rules, and binding judgments.
+
+- **Section 79(1):** Provides a conditional exemption from liability for third-party information, data, or communication links made available or hosted by an intermediary, subject to the section's conditions.
+- **Section 79(2):** Sets eligibility conditions. In summary, the intermediary's role must fit the statutory conditions around providing access, hosting, or temporary storage; it must not initiate the transmission, select the receiver, or select or modify the information; and it must observe due diligence and applicable government-prescribed guidelines.
+- **Section 79(3):** Specifies circumstances in which the exemption does not apply, including involvement in the unlawful act and failure to act expeditiously after the legally relevant knowledge or notification described in the provision.
+- **Due diligence rules:** The supplied explainer identifies the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, as the main operational framework, subject to amendments. Exact obligations and deadlines must be checked against the current notified text and the intermediary's category.
+- **Shreya Singhal v. Union of India (2015):** The supplied summary says the Supreme Court read down “actual knowledge” in Section 79(3)(b), linking it to a court order or a government/agency notification on the relevant constitutional grounds, rather than treating every private complaint as sufficient. Check the judgment's exact wording and scope.
+- **Google India Pvt. Ltd. v. Visakha Industries (2019):** The supplied summary says the case distinguished the earlier version of Section 79 from the substituted provision. The exact holding, procedural context, and relevance to pre-amendment conduct require reading the judgment itself.
+
+**Important legal-reading cautions**
+
+- Safe harbour is conditional, not blanket immunity for every platform or every type of conduct.
+- “Intermediary” is a statutory category. Do not assume that every service described in the consultation paper as an “online service provider” automatically qualifies for Section 79 protection.
+- Keep the statutory wording, judicial interpretation, subordinate rules, and proposed consultation-paper measures separate. A proposal does not amend Section 79 unless and until the required legal process results in an operative change.
+- The supplied explainer's wording about removal after “actual knowledge” should be read alongside *Shreya Singhal* and the current rules; do not reduce it to a general duty to remove content whenever any private user complains.
+- Verify current amendments and commencement dates from official notifications before stating that a particular obligation or deadline is in force.
+
+
 **4. Government oversight and messaging services**
 
 - The consultation paper envisages powers for the Centre to disable access to individual content, entire accounts, services, or platforms on grounds including national security, public order, defamation, and contempt of court, subject to safeguards and due process.
@@ -330,6 +350,7 @@ These are the links supplied with the initial overview. The descriptions below i
 | R038 | [YouTube video on the reported two-hour takedown rule](https://www.youtube.com/watch?v=mttNpPYkX84&t=99) | Video commentary / news | Verify the legal amendment, applicable request categories, effective date, and exact compliance obligation. |
 | R039 | [Vision IAS video on India's reported two-hour takedown rule](https://www.facebook.com/visionias.upsc/videos/indias-new-2-hour-rule-could-change-your-social-media-feed-indias-new-2-hour-tak/1561700222106164/) | Educational video / commentary | Treat as a secondary explainer; verify against the notified rules and official text. |
 | R040 | [YouTube video on creator copyright-strike concerns](https://www.youtube.com/watch?v=9Qr8Fm_zJNs) | Video commentary | Identify the case and evidence; distinguish individual disputes from systemic prevalence. |
+| R042 | [India Code: Information Technology Act, 2000 (PDF)](https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf); [Indian Kanoon: Section 79](https://indiankanoon.org/doc/844026/); [Mugil Law College: Intermediary liability and safe harbour](https://mugillawcollege.org/articles/intermediary-liability-and-safe-harbour-under-section-79); [Shreya Singhal judgment summary supplied by user](https://mugillawcollege.org/articles/intermediary-liability-and-safe-harbour-under-section-79); [SS Rana: Google India v. Visakha Industries](https://ssrana.in/articles/intermediary-liability-sc-says-section-79-it-act-does-not-protect-intermediaries-supreme-court/) | Statutory text, case-law leads, and secondary legal explainers supplied by the user | Use the official Act and full court judgments as primary authorities. Check the current consolidated Act, amendments, applicable 2021 Rules and later amendments. Secondary summaries are leads, not authoritative statements of the holdings. Testbook and social-media material are not treated as legal authority. |
 | R041 | [Times of India post on creator-economy concerns](https://www.facebook.com/TimesofIndia/posts/india-has-over-40-lakh-content-creators-bjp-mp-raghav-chadha-raised-the-issue-of/1646496294191218/) | Social-media post / journalism lead | Locate the parliamentary statement and verify the creator-count estimate and specific complaint. |
 
 ## 8. Themes to investigate
@@ -406,3 +427,4 @@ See the source register in Section 7. Add complete bibliographic details, author
 | V004 | 2026-12-31 | Added the supplied India-versus-global comparison, structural-driver discussion, comparability cautions, provisional finding F006, and source leads R023–R031. |
 | V005 | 2026-12-31 | Added social-media platform failures, online harms, India's proposed and reported regulatory developments, verification safeguards, provisional finding F007, and source leads R032–R041. |
 | V006 | 2026-12-31 | Extracted and organised the user-supplied Indian Express explainer into source-specific notes; clarified the proposal status, conditional safe-harbour description, and boundaries of what the article establishes. |
+| V007 | 2026-12-31 | Added the user-supplied Section 79 safe-harbour explainer as a supplementary legal research note, with statutory conditions, case-law leads, source-quality distinctions, and verification cautions. |
