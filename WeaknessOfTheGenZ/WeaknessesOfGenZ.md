@@ -14,8 +14,8 @@
 | Topic Code | T002 *(provisional; confirm against the ToPeWe topic register)* |
 | Topic Name | Weaknesses of Gen Z |
 | Research Record | RES001 |
-| Version | V002 |
-| Research Status | Initial research leads recorded; verification pending |
+| Version | V003 |
+| Research Status | Multiple research leads recorded; source verification pending |
 | Last Updated | 2026-12-31 |
 
 ## 2. Purpose
@@ -92,6 +92,39 @@ The following material was supplied as an initial overview on 2026-12-31. It is 
 - What do longitudinal surveys show about trust and workplace expectations?
 - Under what conditions does online activism lead to durable offline outcomes?
 
+
+
+### 5.4 Mental-health pressures and measurable outcomes
+
+The following figures and interpretations were supplied as a second research overview on 2026-12-31. They are recorded as **reported claims requiring source-level verification**, not as confirmed facts. Several figures may come from surveys with different samples, years, and definitions, so they must not be combined as though they describe one population.
+
+**Workplace turnover and productivity:**
+
+- **Mental-health-related job exits:** A Mind Share Partners article reports that 75% of Gen Z workers surveyed had left a role at least partly for mental-health reasons, compared with 50% of Millennials and 10% of Baby Boomers. Verify the original survey, fieldwork year, sample, wording, and whether this is a representative estimate.
+- **Frontline burnout:** A UKG report is cited as finding that 83% of Gen Z frontline employees experience burnout and 36% would quit because work negatively affects their physical or mental well-being. Check the report's definition of burnout, sample size, geography, and the distinction between intention to quit and actual turnover.
+- **Productivity loss:** A Yahoo article citing Vitality is reported to describe 54 lost productive days per year among burnt-out Gen Z workers. Trace this number to the original Vitality report and inspect how productivity loss was calculated. Do not interpret it as 54 full days of absence unless the source explicitly says so.
+- **NEET status and mental health:** A paper in the *Journal of Child Psychology and Psychiatry* is cited for higher concurrent mental-health and substance-use disorder rates among young people who are NEET. Verify the study population, age range, design, direction of association, and whether it supports the additional claim about job-search commitment.
+
+**Academic disruption and exam setbacks:**
+
+- **High-stakes examinations:** A *Child Development* paper is cited for associations between failing a high-stakes exit exam and a 21% higher likelihood of a psychological diagnosis, 57% lower odds of graduating, and 44% lower odds of entering higher education within five years. Confirm the paper's population, exam context, statistical model, baseline comparison, and whether these are percentage changes in odds rather than percentage-point changes in probability.
+- **Campus counselling demand:** A five-fold increase in college students seeking mental-health support over five years is attributed to the Center for Collegiate Mental Health at Penn State. The exact report, years, participating institutions, and whether the count represents unique students, appointments, or service use need confirmation.
+- **Preparedness and perfectionism:** Walton Family Foundation / Gallup material is cited for only 22% of Gen Z students feeling very prepared for post-college success and for students facing perfection pressure being two to three times more likely to report anxiety, loneliness, and emotional exhaustion. Verify survey wording, sample, year, and whether the comparisons are correlational.
+
+**Clinical distress and access to care:**
+
+- **Depressive episodes and sadness:** The Annie E. Casey Foundation article is cited for a 20% major depressive episode figure among adolescents and young adults and a 42% persistent sadness or hopelessness figure among high-school students. Check the age groups, survey years, geography, and whether the figures refer to different datasets or populations.
+- **Unmet treatment needs:** McKinsey is cited for Gen Z being 1.6 to 1.8 times more likely than Millennials to go without behavioural-health treatment, with cost barriers reported by one in four respondents. Verify the original survey, denominator, comparison method, and whether the result measures unmet need, delayed care, or non-use.
+
+**Interpretation cautions:**
+
+- Mental-health distress is not evidence of laziness, weak character, or poor work ethic.
+- A reported association between distress and academic or employment outcomes does not by itself establish that mental health is the sole cause.
+- Job turnover, intention to quit, absenteeism, presenteeism, lost productivity, and NEET status are different measures and must remain distinct.
+- Findings from a specific country, employer sample, student cohort, or frontline workforce should not be generalised to all Gen Z.
+- “Gen Z” birth-year boundaries vary by source. Record the definition used in each study instead of assuming one universal range.
+
+
 ## 6. Findings register
 
 Do not mark a claim as established merely because it appears in an article, video, or commentary. Record the source, population, method, and limitations first.
@@ -102,6 +135,7 @@ Do not mark a claim as established merely because it appears in an article, vide
 | F002 | Economic conditions may delay or obstruct traditional adult milestones. | Initial source leads R006–R008 | Not yet established | Not assessed | Compare economic indicators across generations and countries. |
 | F003 | AI may reshape entry-level work available to young adults. | Initial source leads R007–R008 | Not yet established | Not assessed | Separate exposure to automation from demonstrated job displacement. |
 | F004 | Workplace expectations, institutional trust, and online activism may create distinct challenges. | Initial source leads R009–R011 | Not yet established | Not assessed | Seek representative surveys and case studies. |
+| F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |
 
 ## 7. Source register
 
@@ -120,6 +154,22 @@ These are the links supplied with the initial overview. The descriptions below i
 | R009 | [Carnegie Endowment: Social Media, Gen Z Protests in Nepal and Indonesia](https://carnegieendowment.org/emissary/2025/09/social-media-gen-z-protests-nepal-indonesia-promises-pitfalls) | Analysis / commentary | Examine the specific country cases and distinguish them from claims about all Gen Z. |
 | R010 | [Medium article](https://medium.com/@monalazzar/the-heartbreaking-reason-why-gen-z-is-checking-out-of-life-da4e1fba96ba) | Personal commentary / online article | Same source as R005 and R008; not an independent source. |
 | R011 | [Forbes article](https://www.forbes.com/sites/kianbakhtiari/2026/07/12/what-happened-to-adulthood-welcome-to-gen-zs-liquid-adulthood/) | Commentary / analysis | Same source as R003; not an independent source. |
+
+### Additional source leads supplied on 2026-12-31
+
+| ID | Source | Type / initial classification | Verification note |
+|---|---|---|---|
+| R012 | [BRUR-hosted PDF (URL supplied in truncated form)](https://brur.ac.bd/storage/publishJournal/2025/Sep/impact-of-academic-p..._1758711411_171.pdf) | Academic paper, details pending | The supplied URL contains an ellipsis and may not resolve. Obtain the complete URL, title, authors, and publication details before relying on it. |
+| R013 | [Simply Psychology: Gen Z mental-health crisis](https://www.simplypsychology.com/articles/gen-z-mental-health-crisis) | Explainer / secondary source | Trace statistics and claims to original studies. |
+| R014 | [CNBC: Mental-health issues cause record numbers of Gen X and Gen Z to leave jobs](https://www.cnbc.com/2019/10/11/mental-health-issues-cause-record-numbers-of-gen-x-z-to-leave-jobs.html) | Journalism | Check the underlying survey and note the 2019 date. |
+| R015 | [Yahoo: Burnt-out Gen Z employees miss productive days](https://www.yahoo.com/lifestyle/burnt-gen-z-employees-miss-141735134.html) | Journalism / report summary | Trace the 54-day figure to the original Vitality research and its calculation. |
+| R016 | [Child Development, volume 95, issue 1, page 242](https://academic.oup.com/chidev/article/95/1/242/8255413) | Peer-reviewed research article | Verify exact study design and interpret odds ratios correctly. |
+| R017 | [Journal of Child Psychology and Psychiatry, DOI 10.1111/jcpp.12459](https://acamh.onlinelibrary.wiley.com/doi/10.1111/jcpp.12459) | Peer-reviewed research article | Verify cohort, age range, longitudinal design, and the claims attributed to it. |
+| R018 | [Mind Share Partners: Why 50% of Millennials and 75% of Gen Z workers have left jobs](https://www.mindsharepartners.org/blog/why-50-of-millennial-and-75-of-gen-z-workers-have-left-jobs) | Workplace survey / report summary | Locate the original report and verify sample, survey year, and exact question wording. |
+| R019 | [UKG: 83% of Gen Z frontline employees are burned out](https://www.ukg.in/company/newsroom/ukg-83-gen-z-frontline-employees-are-burned-out-work-over-one-third-may-quit-because-it) | Employer / workforce survey | Verify geography, sample, burnout definition, and quit intention versus actual turnover. |
+| R020 | [Walton Family Foundation: Gen Z emotional wellness and future success](https://nextgeninsights.waltonfamilyfoundation.org/resources/new-data-explores-the-connection-between-gen-zs-emotional-wellness-and-future-success/) | Survey / research summary | Check Gallup methodology, sample, year, and the meaning of “very prepared.” |
+| R021 | [Annie E. Casey Foundation: Generation Z and mental health](https://www.aecf.org/blog/generation-z-and-mental-health) | Secondary data summary | Trace the 20% and 42% figures to the original federal datasets and identify their age groups and years. |
+| R022 | [McKinsey: Behavioural-health challenges facing Generation Z](https://www.mckinsey.com/industries/healthcare/our-insights/addressing-the-unprecedented-behavioral-health-challenges-facing-generation-z) | Healthcare analysis / survey summary | Verify the 1.6–1.8 comparison and cost-barrier denominator against the underlying data. |
 
 ## 8. Themes to investigate
 
@@ -190,4 +240,5 @@ See the source register in Section 7. Add complete bibliographic details, author
 | Version | Date | Changes |
 |---|---|---|
 | V001 | 2026-12-31 | Created the initial research-record structure. |
-| V002 | 2026-12-31 | Added the supplied overview as preliminary research leads, a source register, verification questions, and provisional findings. |
+| V002 | 2026-12-31 | Added the first supplied overview as preliminary research leads, a source register, verification questions, and provisional findings. |
+| V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |
