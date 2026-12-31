@@ -177,6 +177,70 @@ A fourth overview was supplied on 2026-12-31. It describes concerns about social
 4. **Youth access and classroom phone restrictions:** The supplied Times of India report describes state-level debate, including Andhra Pradesh and Karnataka, about age-based social-media restrictions and limits on phone use in classrooms. Confirm each state's actual policy status: proposal, political statement, consultation, executive direction, or enacted rule. Separate social-media age limits from school-device policies.
 5. **Creator-economy and copyright disputes:** The overview points to concerns about allegedly false copyright strikes affecting creators and to legal disputes over intermediary takedown processes and safe-harbour liability. Verify the specific cases, legal arguments, and evidence of economic impact. Do not assume that every copyright complaint is fraudulent or that a reported dispute establishes a systemic platform-wide failure.
 
+
+
+#### Source-specific extraction: The Indian Express, 25 December 2026
+
+The user supplied the full text of Soumyarendra Barik's *The Indian Express* explainer, “Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says” (published 25 December 2026). This section records what that article itself says. It is a journalistic explanation of a MeitY consultation paper, not the consultation paper's full legal text.
+
+**1. Recommendation systems and feed controls**
+
+- Users could be allowed to opt out of algorithmically recommended feeds at any time and choose chronological feeds.
+- The article describes recommendation services broadly: ranking content non-chronologically, suggesting accounts to follow, and displaying content users did not expressly choose.
+- Companies could be required to disclose recommendation-system source code and significant modifications.
+- Other proposals include independent audits, disclosure of payments received for sponsored recommendations, and restrictions on designs intended to encourage compulsive content consumption.
+- Recommendation systems would be expected not to amplify unlawful information or content prejudicial to India's sovereignty, national security, or public order.
+
+**2. Complaints involving verified and unverified accounts**
+
+- For certain harmful online activity complaints, content posted by an unverified account could be removed immediately on receipt of a complaint.
+- A verified account would be given an opportunity to respond before the platform decides.
+- For the more serious categories listed by the article, platforms would conduct a preliminary assessment and immediately remove offending content regardless of verification status. Examples include child sexual abuse material, digital-arrest scams, sextortion, non-consensually circulated intimate images, and deepfakes.
+- The article says the consultation paper does not specify the exact mechanism for voluntary user verification and verification marks.
+- Other named harms include clickbait, doxxing, cyber harassment, impersonation, and circulation of false information.
+
+**3. Wider scope: “online service providers”**
+
+- The consultation paper uses “online service providers” (OSPs), rather than relying only on the existing “intermediary” framing.
+- The proposed scope described in the article includes social-media companies, messaging applications, AI content-generation services, app stores, e-commerce platforms, VPN providers, and domain-name registrars.
+- The article explicitly says the paper does **not** propose an outright withdrawal of safe-harbour protection. It quotes the paper as saying an OSP that meets applicable IT Act and other legal obligations would continue to receive exemption from liability.
+- The article says the paper does not clarify whether Section 79 of the IT Act would be amended or how safe-harbour protections would apply across different OSP categories.
+
+**4. Government oversight and messaging services**
+
+- The consultation paper envisages powers for the Centre to disable access to individual content, entire accounts, services, or platforms on grounds including national security, public order, defamation, and contempt of court, subject to safeguards and due process.
+- An expert committee could recommend interventions concerning particular technology features and functionalities.
+- Messaging applications could be required to verify users, facilitate communication between competing services where technically feasible, and limit how long sent messages can be edited.
+- VPN providers could face registration requirements.
+- OSPs could be required to preserve information in machine-readable formats and facilitate timely access to data by law-enforcement agencies.
+
+**5. Child safety, funding, and complaints**
+
+- Proposed child-safety measures include restricting potentially harmful design features, prohibiting tracking children for targeted advertising, introducing age-assurance mechanisms, and providing parental controls.
+- Companies operating in India could be required to form teams of Indian experts in areas such as psychiatry, education, health, and culture to assess the suitability of content accessible to children.
+- A proposed Online Safety Fund could receive government grants, levies, cess, penalties, and contributions from technology companies. An expert committee could recommend company contributions based on the scale and nature of their operations.
+- A proposed grievance process would allow users to approach a state-level grievance redressal officer, escalate to a central-level authority, and subsequently approach a High Court.
+
+**What this article does not establish**
+
+- It does not establish that these proposals have been enacted or are currently enforceable. The measures are presented as proposals in a consultation paper.
+- It does not provide the full draft text, detailed definitions, implementation timetable, or all safeguards.
+- It does not quantify how often algorithmic recommendations cause harm, how many mistaken removals might occur, or how the proposed controls would work in practice.
+- It does not establish that safe harbour will be removed. Its account says the consultation paper does not propose an outright withdrawal, while leaving important legal questions unresolved.
+- The article's description should not be used as evidence for the separate claims about February 2026 takedown deadlines, Meta's reported restriction totals, or March–July blocking-order counts. Those claims require their own sources.
+
+**Research questions raised by this source**
+
+1. What exact choices and technical standards would make chronological-feed opt-out meaningful and accessible?
+2. How could source-code disclosure and independent audits protect security, privacy, and legitimate trade secrets while enabling accountability?
+3. What evidence and safeguards would govern the different complaint procedures for verified and unverified accounts?
+4. How would voluntary verification and mandatory messaging-app verification differ, and what personal data would be collected?
+5. How would the proposed OSP category interact with existing intermediary rules and Section 79 safe harbour?
+6. What limits, authorisation processes, notice, appeal, and independent oversight would apply to disabling accounts, services, or platforms?
+7. How would machine-readable data preservation and law-enforcement access be constrained to protect privacy and prevent overbroad collection?
+8. Who would govern the Online Safety Fund, how would contributions be calculated, and how would spending be audited?
+9. How would age assurance avoid excluding children from beneficial services or collecting excessive identity data?
+
 #### Questions for verification
 
 - What exact failures are attributed to platforms: failure to detect harmful content, slow response, inconsistent enforcement, weak user protection, or lack of transparency?
@@ -260,7 +324,7 @@ These are the links supplied with the initial overview. The descriptions below i
 | R032 | [The Hindu: Why are more social-media posts being taken down in India?](https://www.thehindu.com/videos/why-are-more-social-media-posts-being-taken-down-in-india-the-hindu-explains/article71783423.ece) | Video explainer / journalism | Identify the underlying government data, time period, and definitions for reported takedowns. |
 | R033 | [YouTube video on India's proposed online-safety framework](https://www.youtube.com/watch?v=RODwRH7Co6A&t=92) | Video commentary / news | Trace claims to the official draft and verify the minister's statements and proposal status. |
 | R034 | [YouTube video on India's online-safety proposals](https://www.youtube.com/watch?v=oEY0ZiNhnZI) | Video commentary / news | Identify publisher, date, cited documents, and which measures are proposed versus operative. |
-| R035 | [Indian Express: Explainer on India's proposed online-safety rules](https://indianexpress.com/article/explained/explained-sci-tech/india-sweeping-online-safety-proposals-details-11020500/) | Journalism / policy explainer | Use as a guide to the draft, then verify every legal claim against the official text. |
+| R035 | [Indian Express: “Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says”](https://indianexpress.com/article/explained/explained-sci-tech/india-sweeping-online-safety-proposals-details-11020500/) | Journalism / policy explainer by Soumyarendra Barik, published 25 December 2026 | User supplied the article text. Section 5.6 records its specific account of feed controls, recommendation-system audits and disclosures, verified/unverified complaint handling, OSP scope, conditional safe harbour, government oversight, messaging/VPN proposals, child-safety measures, the Online Safety Fund, and grievance escalation. Verify against the full MeitY consultation paper and applicable law.
 | R036 | [Times of India: Ban, regulate or reform social media for under-15s?](https://timesofindia.indiatimes.com/india/ban-regulate-or-reform-social-media-under-15s-the-india-question/articleshow/128918054.cms) | Journalism / policy debate | Check the status and exact details of state-level proposals and distinguish age limits from classroom phone restrictions. |
 | R037 | [National Herald: Blocking orders and India's Sahyog portal](https://www.nationalheraldindia.com/national/one-blocking-order-every-68-seconds-indias-social-media-takedowns-surge-sahyog-portal-social-media-censorship) | Journalism / analysis | Trace the March–July figure to official records; verify what counts as an order and what content or accounts were affected. |
 | R038 | [YouTube video on the reported two-hour takedown rule](https://www.youtube.com/watch?v=mttNpPYkX84&t=99) | Video commentary / news | Verify the legal amendment, applicable request categories, effective date, and exact compliance obligation. |
@@ -341,3 +405,4 @@ See the source register in Section 7. Add complete bibliographic details, author
 | V003 | 2026-12-31 | Added mental-health-related workplace, academic, and clinical outcome claims as unverified research leads; expanded the source register and verification cautions. |
 | V004 | 2026-12-31 | Added the supplied India-versus-global comparison, structural-driver discussion, comparability cautions, provisional finding F006, and source leads R023–R031. |
 | V005 | 2026-12-31 | Added social-media platform failures, online harms, India's proposed and reported regulatory developments, verification safeguards, provisional finding F007, and source leads R032–R041. |
+| V006 | 2026-12-31 | Extracted and organised the user-supplied Indian Express explainer into source-specific notes; clarified the proposal status, conditional safe-harbour description, and boundaries of what the article establishes. |
