@@ -87,3 +87,25 @@ Before relying on a source, consider:
 ## 7. Reference maintenance
 
 When a new abbreviation is introduced in the main research record, add it here with its full form and usage. Avoid reusing an identifier for a different record. If a term has multiple meanings, define the intended meaning in the context of this project.
+
+
+## 8. Mental-health, education, and workplace terms
+
+| Term | Meaning |
+|---|---|
+| Burnout | A work-related phenomenon associated with chronic workplace stress that has not been successfully managed. Survey definitions may differ; do not assume every self-reported burnout measure is a clinical diagnosis. |
+| Attrition | Reduction in a workforce or group over time, often through employees leaving. It is not the same as intention to quit. |
+| Quiet quitting | A popular term for limiting work effort to the duties or boundaries of a role. Definitions vary and the phrase does not necessarily mean resigning. |
+| Presenteeism | Being present at work while health or other conditions reduce the ability to work effectively. |
+| NEET | Not in education, employment, or training. The age range and measurement period depend on the source. |
+| Treatment gap | The difference between the number of people who need mental-health care and those who receive appropriate care. |
+| Unmet treatment need | A person's need for care that has not been met; surveys may define and measure this differently. |
+| High-stakes examination | An exam whose result has substantial consequences for progression, selection, or access to opportunities. |
+| Entrance-exam bottleneck | A selection system in which many candidates compete for a limited number of places or pathways. |
+| Macroeconomic uncertainty | Uncertainty about broad economic conditions such as inflation, employment, growth, interest rates, and household purchasing power. |
+| Housing affordability | The relationship between housing costs and the resources available to households. |
+| Stigma | Negative social attitudes or discrimination that may discourage people from disclosing a difficulty or seeking support. |
+| Screening measure | A questionnaire or assessment used to identify possible symptoms or risk; it is not automatically a clinical diagnosis. |
+| Denominator | The total number of people or observations used as the base when calculating a percentage. Always check who is included. |
+| Comparability | The extent to which two statistics measure the same concept using sufficiently similar populations, methods, and time periods. |
+
