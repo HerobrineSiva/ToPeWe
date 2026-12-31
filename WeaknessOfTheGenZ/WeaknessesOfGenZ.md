@@ -14,7 +14,7 @@
 | Topic Code | T002 *(provisional; confirm against the ToPeWe topic register)* |
 | Topic Name | Weaknesses of Gen Z |
 | Research Record | RES001 |
-| Version | V003 |
+| Version | V009 |
 | Research Status | Multiple research leads recorded; source verification pending |
 | Last Updated | 2026-12-31 |
 
@@ -319,6 +319,56 @@ A fifth overview was supplied on 2026-12-31. It raises questions about early exp
 - Avoid shame-based or sensational language. Discuss prevention, education, support, and safeguarding with care.
 - Do not reproduce explicit material or seek identifying details about minors. Any child sexual abuse material concern should be handled through appropriate safeguarding and legal channels.
 
+### 5.8 Online spaces, substance-use exposure, and Gen Z
+
+A sixth overview was supplied on 2026-12-31. It proposes that online spaces can influence how young people encounter, discuss, normalise, and sometimes obtain substances. It raises questions about social-media exposure, creator and peer content, online marketing, non-medical use of medicines, illicit online markets, mental-health overlap, and digital habits that may co-occur with substance use.
+
+**Evidence status:** This is a research lead, not proof that online platforms directly cause substance use or that Gen Z has a higher rate of substance-use disorder. The strongest source leads currently identified concern adolescents in specific US samples. They do not establish India-wide or worldwide prevalence. Keep exposure, experimentation, current use, problematic use, and a diagnosed substance-use disorder separate.
+
+#### Online exposure and substance-use associations
+
+1. **Social-media posts about drugs and alcohol:** A study of 586 middle- and high-school-aged youth found that seeing a social-media post about drugs or alcohol in the previous 12 months was associated with higher odds of ever using alcohol, cannabis, e-cigarettes, and multiple substances. The study also reported associations between the number of social-media platforms used and some substance-use outcomes, and between problematic internet-use scores and cannabis, e-cigarette, and multiple-substance use. The paper is observational; the reported associations do not show that exposure caused use. Its sample and measures must be considered before generalising (R048).
+2. **Cannabis and e-cigarette content:** A survey study involving 7,612 adolescents examined exposure to cannabis and e-cigarette posts, including content from creators and peers. Its longitudinal component reported associations between frequent exposure to some content and later initiation or use outcomes. The study population was California high-school students, not a representative sample of all Gen Z or Indian youth. Check the separate longitudinal and cross-sectional study components and their exact outcomes before quoting individual estimates (R049).
+3. **Algorithms, peer signalling, and creator culture:** The supplied overview suggests that repeated exposure, recommendations, peer posts, and creator content may make substance use appear more common or socially accepted. Treat this as a plausible mechanism to investigate, not an established explanation for any individual's behaviour. Distinguish algorithmic recommendations from content deliberately searched for or shared by friends.
+4. **Multi-platform use and compulsive internet habits:** The overview suggests that broader platform use and problematic internet habits may correlate with use of nicotine, cannabis, or multiple substances. R048 reports associations for some of these measures, but does not establish that high platform count or frequent checking causes substance use.
+5. **Online promotion and sales of products:** The supplied material raises concerns about marketing of flavoured vaping products, misuse of over-the-counter medicines such as dextromethorphan, and concentrated kratom-derived products such as 7-hydroxymitragynine (7-OH). It also mentions online access to benzodiazepines or stimulants without appropriate clinical oversight. These are separate product, regulatory, and health questions. Verify each product's legal status, pharmacology, marketing pathway, and evidence of youth exposure using reliable public-health and regulatory sources. Do not treat all OTC medicines, supplements, or online pharmacies as equivalent.
+6. **Counterfeit medicines and synthetic opioids:** The supplied overview warns that counterfeit pills sold through illicit online channels may contain unexpected potent synthetic opioids, including nitazenes. This is a serious harm-reduction concern, but the prevalence, geography, and specific products involved need evidence from toxicology alerts, law-enforcement or public-health surveillance, and forensic testing. Do not imply that every online medicine purchase contains such substances.
+7. **Telehealth and access barriers:** The overview proposes that some people who face untreated anxiety or other health needs may seek controlled medicines through online sellers or misuse telehealth pathways. Investigate legitimate telemedicine separately from illegal prescribing, counterfeit supply, and non-medical use. Do not frame mental-health conditions as a cause of drug misuse without evidence; access barriers, prescribing practices, social conditions, and individual circumstances may all matter.
+8. **Mental-health overlap and self-medication:** Anxiety, ADHD, mood disorders, trauma, sleep problems, and other conditions may co-occur with substance use. The supplied overview suggests self-medication as one possible pathway. This requires careful clinical and epidemiological evidence and should not be used to infer that people with these conditions are likely to misuse substances.
+9. **“E-drugs” and overlapping digital habits:** The overview mentions audio/visual entrainment tracks sometimes marketed as “e-drugs”, alongside gaming and heavy phone use. The claim that such tracks produce drug-like intoxication or compound substance-use harms is not established by the sources identified so far. Treat it as a separate evidence question; do not equate ordinary music, gaming, or high screen time with pharmacological drug use.
+
+#### India: support and service information
+
+The supplied overview lists the National De-Addiction Helpline 14446 and the MANAS National Narcotics Helpline 1933. Official Government of India material confirms that 14446 provides de-addiction-related assistance and that 1933 is the MANAS helpline for drug-related reporting and support; the services are described as integrated (R050–R051). The Ministry also identifies the Nasha Mukt Bharat Abhiyaan and the NMBA 2.0 mobile application as public initiatives, including a facility locator for de-addiction centres. Use the official programme name rather than assuming “Nasha Mukt Yuva app” is the formal app name. Recheck official contact details before publication because services can change.
+
+These helplines are support and reporting routes, not substitutes for emergency medical care. Suspected overdose, severe intoxication, or immediate danger requires urgent local medical assistance.
+
+#### Questions for further investigation
+
+- Which platforms and content types are associated with exposure to alcohol, nicotine, cannabis, prescription medicines, or other substances?
+- Do longitudinal studies show that exposure precedes initiation, and how do they control for peer use, family environment, prior behaviour, mental health, and socioeconomic factors?
+- What is the difference between seeing a post, engaging with it, receiving recommendations, and buying a product through an online channel?
+- How do platform algorithms, influencers, peer networks, and online communities affect perceived norms?
+- What evidence exists for substance marketing aimed at young people in India, including vaping products and products sold through informal online channels?
+- What do Indian law and current regulations say about e-cigarettes, controlled medicines, online pharmacies, telemedicine, and narcotic or psychotropic substances?
+- What toxicology evidence documents counterfeit pills or nitazene exposure in India, and what is the geographic and temporal scope?
+- How should researchers distinguish legitimate telehealth from unsafe or unlawful online supply?
+- What evidence supports or challenges the proposed relationship between mental-health conditions, self-medication, and substance use?
+- Is there credible evidence for the claimed effects of “e-drugs”, or are these claims primarily marketing language and anecdote?
+- Which Indian prevention, counselling, treatment, and rehabilitation services are available to adolescents and young adults, and how accessible are they?
+
+#### Interpretation and safeguarding cautions
+
+- Do not describe correlation as proof that social media causes substance use.
+- Do not generalise findings from US school samples to all Gen Z or to India.
+- Distinguish lifetime experimentation, past-month use, initiation, polysubstance use, problematic use, and diagnosed substance-use disorder.
+- Do not stigmatise people with ADHD, anxiety, depression, or other mental-health conditions.
+- Do not provide instructions for obtaining, preparing, combining, or misusing substances.
+- Treat counterfeit-pill and overdose risks seriously without sensationalising or implying unsupported prevalence.
+- Prefer official Indian public-health, narcotics-control, drug-regulatory, and clinical sources for India-specific claims.
+- Record the exact source URL, publication date, study design, sample, and denominator before adding numerical claims.
+
+
 ## 6. Findings register
 
 Do not mark a claim as established merely because it appears in an article, video, or commentary. Record the source, population, method, and limitations first.
@@ -332,6 +382,7 @@ Do not mark a claim as established merely because it appears in an article, vide
 | F005 | Mental-health pressures may be associated with workplace, academic, and healthcare outcomes for some young people. | Initial source leads R012–R022 | Multiple populations and geographies; not yet verified | Not assessed | Check original study designs, definitions, denominators, and causal limits. |
 | F006 | India-specific academic, workplace, and treatment-access conditions may differ from selected global patterns, while financial anxiety and workplace stress are reported internationally. | Initial source leads R023–R031 | India and selected international survey populations; not yet verified | Not assessed | Figures are not directly comparable until definitions, samples, years, and denominators are checked. |
 | F008 | Early exposure to pornography and self-reported difficulty cutting back are reported in a 2025 UK survey, while clinical frameworks distinguish problematic patterns from frequency alone. | LADbible/ResearchBods survey reporting and ICD-11 clinical descriptions (R043–R046) | UK survey respondents; clinical criteria are not Gen Z-specific | Not assessed | Do not infer population-wide addiction prevalence, causation, or India-wide rates. Distinguish use, frequent use, self-reported difficulty, distress, and CSBD. |
+| F009 | Exposure to substance-related social-media content and some measures of platform or problematic internet use are associated with substance-use outcomes in specific adolescent samples; online influence and access pathways warrant further study. | Adolescent social-media/substance-use studies (R048–R049) | US middle/high-school and California high-school samples | Not assessed | Observational associations do not prove causation or establish Gen Z or India-wide prevalence. Distinguish exposure, experimentation, current use, polysubstance use, and substance-use disorder. |
 | F007 | Reported platform failures and online harms have contributed to debate over stronger social-media regulation in India, but the scale of harms and effects of proposed or recent rules require source-level verification. | Initial source leads R032–R037 | India; platform governance and youth safety | Not assessed | Separate proposed measures from operative law; verify takedown deadlines and blocking statistics using official documents and original disclosures. |
 
 ## 7. Source register
@@ -396,6 +447,10 @@ These are the links supplied with the initial overview. The descriptions below i
 | R045 | [Mayo Clinic: Compulsive sexual behavior, diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/compulsive-sexual-behavior/diagnosis-treatment/drc-20360453) | Clinical explainer | States that compulsive sexual behaviour is not a DSM-5-TR diagnosis and summarises ICD-11 CSBD; secondary clinical information, not a substitute for diagnostic manuals. |
 | R046 | [Compulsive sexual behaviour disorder in the ICD-11](https://pmc.ncbi.nlm.nih.gov/articles/PMC5775124/) | Peer-reviewed clinical / classification discussion | Explains the ICD-11 placement of CSBD under impulse-control disorders and cautions against assuming it is equivalent to a behavioural addiction. |
 | R047 | [Madras High Court: *S. Harish v. Inspector of Police and Another*, Crl.O.P. No. 37 of 2024 (PDF)](https://www.verdictum.in/pdf_upload/2024-mhc-5769-1578897.pdf) | Primary court order | Read the complete order for its legal holding and distinguish case-specific observations about education and counselling from epidemiological evidence. Related reporting: [Indian Express](https://indianexpress.com/article/cities/chennai/gen-z-kids-porn-addiction-society-educate-madras-hc-9107088/). |
+| R048 | [Association between social media use and substance use among middle and high school-aged youth](https://pmc.ncbi.nlm.nih.gov/articles/PMC11062178/) | Peer-reviewed observational study | Sample of 586 youth. Reports associations between drug/alcohol post exposure, platform-use measures, problematic internet-use scores, and some substance-use outcomes. Do not interpret as causal evidence or population-wide prevalence. |
+| R049 | [E-cigarette and cannabis social media posts and adolescent substance use](https://pmc.ncbi.nlm.nih.gov/articles/PMC12188343/) | Peer-reviewed survey study with a longitudinal component | Includes 7,612 adolescents in California high schools across study components. Check which findings are longitudinal versus cross-sectional and retain the study's population and outcome definitions. |
+| R050 | [Press Information Bureau: Government information on de-addiction helpline 14446 and MANAS 1933](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247770&lang=1&reg=1) | Official Government of India release | Confirms the helpline numbers and describes integration of 14446 with MANAS 1933. Recheck current service details before publication. |
+| R051 | [Narcotics Control Bureau: Annual Report 2024](https://www.narcoticsindia.nic.in/Publication/ncb-annual-report-2024.pdf) | Official government annual report | Describes MANAS 1933 and its integration with 14446. Use the report's page-level details and current official sources when citing service arrangements. |
 | R041 | [Times of India post on creator-economy concerns](https://www.facebook.com/TimesofIndia/posts/india-has-over-40-lakh-content-creators-bjp-mp-raghav-chadha-raised-the-issue-of/1646496294191218/) | Social-media post / journalism lead | Locate the parliamentary statement and verify the creator-count estimate and specific complaint. |
 
 ## 8. Themes to investigate
@@ -474,3 +529,4 @@ See the source register in Section 7. Add complete bibliographic details, author
 | V006 | 2026-12-31 | Extracted and organised the user-supplied Indian Express explainer into source-specific notes; clarified the proposal status, conditional safe-harbour description, and boundaries of what the article establishes. |
 | V007 | 2026-12-31 | Added the user-supplied Section 79 safe-harbour explainer as a supplementary legal research note, with statutory conditions, case-law leads, source-quality distinctions, and verification cautions. |
 | V008 | 2026-12-31 | Added the supplied pornography-use and compulsive-sexual-behaviour research lead; distinguished UK survey self-reports from clinical diagnosis, added ICD-11/DSM-5-TR context, and recorded the Madras High Court case with legal and evidence cautions. |
+| V009 | 2026-12-31 | Added the supplied online substance-use exposure research lead; separated observational associations from causation, added two adolescent study sources, documented India helpline details against official sources, and flagged unsupported product, illicit-market, mental-health, and “e-drugs” claims for verification. |
