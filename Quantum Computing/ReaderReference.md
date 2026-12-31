@@ -16,7 +16,7 @@ Main document: [QuantumComputing](./QuantumComputing)
 | Quantum computing | Computation that uses quantum-mechanical systems to represent and process information. |
 | Qubit | A quantum bit, the basic unit of quantum information. |
 | Quantum state | The mathematical description of a quantum system. |
-| Basis state | One of the reference states used to describe or measure a quantum system. For a computational-basis qubit these are `|0⟩` and `|1⟩`. |
+| Basis state | One of the reference states used to describe or measure a quantum system. For a computational-basis qubit these are `\\|0⟩` and `\\|1⟩`. |
 | Superposition | A quantum state formed as a linear combination of basis states. |
 | Probability amplitude | A complex number associated with a basis state; its squared magnitude gives the probability of that measurement outcome in the relevant basis. |
 | Measurement | An operation that obtains a classical result from a quantum system according to measurement probabilities. |
@@ -36,9 +36,9 @@ Main document: [QuantumComputing](./QuantumComputing)
 
 | Symbol | Meaning |
 |---|---|
-| `|0⟩` | Computational basis state zero. |
-| `|1⟩` | Computational basis state one. |
-| `|ψ⟩` | “Ket psi”; notation for a quantum state vector. |
+| `\\|0⟩` | Computational basis state zero. |
+| `\\|1⟩` | Computational basis state one. |
+| `\\|ψ⟩` | “Ket psi”; notation for a quantum state vector. |
 | `α` | Alpha; a complex probability amplitude. |
 | `β` | Beta; a complex probability amplitude. |
 | `|α|²` | Probability of measuring 0 for the state `α|0⟩ + β|1⟩` in the computational basis. |
