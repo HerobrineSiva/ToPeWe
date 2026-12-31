@@ -109,3 +109,22 @@ When a new abbreviation is introduced in the main research record, add it here w
 | Denominator | The total number of people or observations used as the base when calculating a percentage. Always check who is included. |
 | Comparability | The extent to which two statistics measure the same concept using sufficiently similar populations, methods, and time periods. |
 
+
+## 9. Social-media and platform-governance terms
+
+| Term | Meaning |
+|---|---|
+| Deepfake | Synthetic or manipulated audio, image, or video that makes a person appear to say or do something they did not. The term is often used for AI-generated media, but not every edited media item is a deepfake. |
+| Intermediary | Under India's information-technology legal framework, an entity that receives, stores, or transmits electronic records on behalf of another person. The exact legal definition and obligations must be checked in the applicable law. |
+| Safe harbour | A legal protection that may limit an intermediary's liability for third-party information when statutory conditions are met. It is conditional, not blanket immunity. |
+| Takedown | Removal or disabling of access to content in response to a request, notice, or legal direction. The authority, process, deadline, and affected material matter. |
+| Blocking order | A direction under applicable law to prevent access to specified information or resources. It is not automatically equivalent to an individual post removal or account suspension. |
+| Age assurance | Methods used to estimate or verify whether a user meets an age threshold. Methods can have different accuracy, privacy, and security implications. |
+| Content moderation | Platform processes for reviewing, ranking, restricting, labelling, or removing user-generated content under law or platform policies. |
+| Platform transparency report | A disclosure by a platform about specified enforcement, government requests, or moderation activity. Definitions and reporting periods vary, so figures may not be comparable. |
+| Sahyog portal | A government system referred to in reporting about coordination of online-content blocking requests. Verify its official mandate and procedures from primary government documentation. |
+| Online safety | Policies, technical measures, and practices intended to reduce online harms while considering rights such as privacy and freedom of expression. |
+| Over-removal | Removal or restriction of content that should not have been restricted under the applicable law or policy, including potentially lawful expression. |
+| Copyright strike | A platform enforcement action following a copyright complaint or claim. A strike is not, by itself, proof that a complaint was valid or fraudulent. |
+| Youth safety | Measures intended to protect children and adolescents online, including protection from exploitation, abuse, harmful content, and unsafe product design. |
+| Due process | Fair procedures and safeguards, such as notice, reasons, an opportunity to challenge a decision, and appropriate review. The exact requirements depend on the legal context. |
